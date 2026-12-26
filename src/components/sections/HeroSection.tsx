@@ -86,12 +86,12 @@ export default function HeroSection() {
     }
 
     if (!activeSlide) {
-        return <section className="pavanity-home-hero" />;
+        return <section className="keshav-home-hero" />;
     }
 
     return (
         <section
-            className="pavanity-home-hero"
+            className="keshav-home-hero"
             aria-label="Featured home banners"
             aria-roledescription="carousel"
             onMouseEnter={pauseAutoAdvance}
@@ -112,9 +112,9 @@ export default function HeroSection() {
                         key={slide.id}
                         aria-hidden={activeIndex !== index}
                         className={[
-                            "pavanity-home-hero__slide",
+                            "keshav-home-hero__slide",
                             activeIndex === index
-                                ? "pavanity-home-hero__slide--active"
+                                ? "keshav-home-hero__slide--active"
                                 : "",
                         ].join(" ")}
                     >
@@ -122,7 +122,7 @@ export default function HeroSection() {
                             src={slide.image}
                             alt=""
                             className={[
-                                "pavanity-home-hero__media",
+                                "keshav-home-hero__media",
                                 index === 0 ? "object-center" : "",
                                 activeIndex === index
                                     ? "scale-100"
@@ -133,20 +133,20 @@ export default function HeroSection() {
                 ))}
             </div>
 
-            <div className="pavanity-home-hero__overlay-left" />
-            <div className="pavanity-home-hero__overlay-bottom" />
+            <div className="keshav-home-hero__overlay-left" />
+            <div className="keshav-home-hero__overlay-bottom" />
 
-            <div className="container-fluid pavanity-home-hero__content">
-                <div className="pavanity-home-hero__copy" key={activeSlide.id}>
-                    <p className="pavanity-home-hero__eyebrow">
+            <div className="container-fluid keshav-home-hero__content">
+                <div className="keshav-home-hero__copy" key={activeSlide.id}>
+                    <p className="keshav-home-hero__eyebrow">
                         {activeSlide.eyebrow}
                     </p>
 
-                    <p className="pavanity-home-hero__title">
+                    <p className="keshav-home-hero__title">
                         {activeSlide.titlePrefix}
                     </p>
-                    <h1 className="pavanity-home-hero__title">
-                        <span className="pavanity-home-hero__highlight">
+                    <h1 className="keshav-home-hero__title">
+                        <span className="keshav-home-hero__highlight">
                             {activeSlide.titleHighlight}
                         </span>
                         <span className="text-white">
@@ -156,9 +156,9 @@ export default function HeroSection() {
                     </h1>
                 </div>
 
-                <div className="pavanity-home-hero__controls">
+                <div className="keshav-home-hero__controls">
                     <div
-                        className="pavanity-home-hero__indicators"
+                        className="keshav-home-hero__indicators"
                         role="group"
                         aria-label="Select hero slide"
                     >
@@ -170,9 +170,9 @@ export default function HeroSection() {
                                 aria-pressed={activeIndex === index}
                                 onClick={() => goToSlide(index)}
                                 className={[
-                                    "pavanity-home-hero__indicator",
+                                    "keshav-home-hero__indicator",
                                     activeIndex === index
-                                        ? "pavanity-home-hero__indicator--active"
+                                        ? "keshav-home-hero__indicator--active"
                                         : "",
                                 ].join(" ")}
                             />
@@ -184,7 +184,7 @@ export default function HeroSection() {
                             type="button"
                             aria-label="Previous hero slide"
                             onClick={goToPreviousSlide}
-                            className="pavanity-home-hero__nav-button"
+                            className="keshav-home-hero__nav-button"
                         >
                             <FiChevronLeft />
                         </button>
@@ -192,7 +192,7 @@ export default function HeroSection() {
                             type="button"
                             aria-label="Next hero slide"
                             onClick={goToNextSlide}
-                            className="pavanity-home-hero__nav-button"
+                            className="keshav-home-hero__nav-button"
                         >
                             <FiChevronRight />
                         </button>

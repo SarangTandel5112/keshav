@@ -3913,7 +3913,7 @@ body[data-aos-easing=ease-in-out-quart] [data-aos] {
 
 .nice-select:is(.dark *) {
   background-color: transparent !important;
-  border: 1px solid var(--pavanity-accent) !important;
+  border: 1px solid var(--keshav-accent) !important;
 }
 
 .nice-select:hover {
@@ -4070,7 +4070,7 @@ body[data-aos-easing=ease-in-out-quart] [data-aos] {
 }
 
 .nice-select .option:hover {
-  background-color: var(--pavanity-accent-strong) !important;
+  background-color: var(--keshav-accent-strong) !important;
 }
 
 .nice-select .option.selected {
@@ -7307,7 +7307,7 @@ screen and (max-height: 300px) {
     margin-top: 0;
     border: 0;
     line-height: 1.3;
-    background-color: var(--pavanity-accent);
+    background-color: var(--keshav-accent);
     -webkit-transform: translateY(-50%);
     -ms-transform: translateY(-50%);
     transform: translateY(-50%);
@@ -7819,7 +7819,7 @@ screen and (max-height: 300px) {
   }
 
   .main-menu::-webkit-scrollbar-thumb {
-    background: var(--pavanity-accent);
+    background: var(--keshav-accent);
     -webkit-border-radius: 20px;
     border-radius: 20px;
   }
@@ -7882,7 +7882,7 @@ screen and (max-height: 300px) {
 }
 
 .hdr_wishList_btn.active svg path {
-  fill: var(--pavanity-accent);
+  fill: var(--keshav-accent);
 }
 
 .wishlist_popup {
@@ -7926,7 +7926,7 @@ screen and (max-height: 300px) {
 }
 
 .wishlist_popup .wishlist-item::-webkit-scrollbar-thumb {
-  background: var(--pavanity-accent);
+  background: var(--keshav-accent);
 }
 
 .wishlist_popup .wishlist-item a:last-child {
@@ -7936,7 +7936,7 @@ screen and (max-height: 300px) {
 }
 
 .hdr_cart_btn.active svg path {
-  fill: var(--pavanity-accent);
+  fill: var(--keshav-accent);
 }
 
 .hdr_cart_popup {
@@ -7981,7 +7981,7 @@ screen and (max-height: 300px) {
 }
 
 .search_popup::-webkit-scrollbar-thumb {
-  background: var(--pavanity-accent);
+  background: var(--keshav-accent);
 }
 
 .search_popup .btn-xs {
@@ -8165,11 +8165,11 @@ screen and (max-height: 300px) {
 }
 
 .hdr-v2-menu ul li:hover a span::before {
-  background-color: var(--pavanity-accent);
+  background-color: var(--keshav-accent);
 }
 
 .hdr-v2-menu ul li.active a span::before {
-  background-color: var(--pavanity-accent);
+  background-color: var(--keshav-accent);
 }
 
 .hdr-v2-menu ul li a span:is(.dark *) {
@@ -8184,7 +8184,7 @@ screen and (max-height: 300px) {
 }
 
 .hdr-v2-menu ul li.active a span:is(.dark *)::before {
-  background-color: var(--pavanity-accent);
+  background-color: var(--keshav-accent);
 }
 
 .hdr-v2-menu ul li .sub-menu,
@@ -8236,47 +8236,47 @@ screen and (max-height: 300px) {
 
 .hdr-v2-menu ul>li:hover>a {
   --tw-text-opacity: 1;
-  color: var(--pavanity-accent);
+  color: var(--keshav-accent);
 }
 
 .hdr-v2-menu ul>li.active>a {
   --tw-text-opacity: 1;
-  color: var(--pavanity-accent);
+  color: var(--keshav-accent);
 }
 
 .hdr-v2-menu ul>li:hover>a span {
   --tw-bg-opacity: 1;
-  background-color: var(--pavanity-accent);
+  background-color: var(--keshav-accent);
 }
 
 .hdr-v2-menu ul>li.active>a span {
   --tw-bg-opacity: 1;
-  background-color: var(--pavanity-accent);
+  background-color: var(--keshav-accent);
 }
 
 .hdr-v2-menu .sub-menu li::before {
   --tw-bg-opacity: 1;
-  background-color: var(--pavanity-accent);
+  background-color: var(--keshav-accent);
 }
 
 .hdr-v2-menu .sub-menu li:hover a {
   --tw-text-opacity: 1;
-  color: var(--pavanity-accent);
+  color: var(--keshav-accent);
 }
 
 .hdr-v2-menu .sub-menu li:hover a:is(.dark *) {
   --tw-text-opacity: 1;
-  color: var(--pavanity-accent);
+  color: var(--keshav-accent);
 }
 
 .hdr-v2-menu .mega-menu ul li:hover a {
   --tw-text-opacity: 1;
-  color: var(--pavanity-accent);
+  color: var(--keshav-accent);
 }
 
 .hdr-v2-menu .mega-menu ul li:hover a:is(.dark *) {
   --tw-text-opacity: 1;
-  color: var(--pavanity-accent);
+  color: var(--keshav-accent);
 }
 
 .hdr_profile_menu.profile-menu-active {
@@ -8587,7 +8587,7 @@ screen and (max-height: 300px) {
 }
 
 .carousel-slider-one .owl-dots .owl-dot.active {
-  background-color: var(--pavanity-accent) !important;
+  background-color: var(--keshav-accent) !important;
 }
 
 .carousel-slider-one .owl-item .crsl-slider-one-thumb {
@@ -9069,7 +9069,7 @@ screen and (max-height: 300px) {
 }
 
 .product-dtls-slider.owl-carousel .owl-dots .owl-dot.active {
-  border-color: var(--pavanity-accent);
+  border-color: var(--keshav-accent);
 }
 
 @media screen and (max-width: 640px) {
@@ -9151,7 +9151,7 @@ screen and (max-height: 300px) {
 }
 
 .home-v3-banner-slider .owl-dots .owl-dot.active {
-  background-color: var(--pavanity-accent) !important;
+  background-color: var(--keshav-accent) !important;
 }
 
 .home-v3-banner-slider .owl-item .crsl-slider-thumb {
@@ -9222,7 +9222,7 @@ screen and (max-height: 300px) {
 }
 
 .dark .carousel-slider-one .owl-dots .owl-dot.active {
-  background-color: var(--pavanity-accent) !important;
+  background-color: var(--keshav-accent) !important;
 }
 
 .dark .home-v3-banner-slider .owl-dots .owl-dot {
@@ -9230,7 +9230,7 @@ screen and (max-height: 300px) {
 }
 
 .dark .home-v3-banner-slider .owl-dots .owl-dot.active {
-  background-color: var(--pavanity-accent) !important;
+  background-color: var(--keshav-accent) !important;
 }
 
 .home-v5-banner-slider .owl-dots {
@@ -9268,7 +9268,7 @@ screen and (max-height: 300px) {
 }
 
 .home-v5-banner-slider .owl-dots .owl-dot.active {
-  background-color: var(--pavanity-accent) !important;
+  background-color: var(--keshav-accent) !important;
   width: 72px;
 }
 
@@ -12874,7 +12874,7 @@ video {
   background-color: rgb(154 144 136 / var(--tw-bg-opacity));
 }
 
-.bg-\[\var(--pavanity-accent)\] {
+.bg-\[\var(--keshav-accent)\] {
   --tw-bg-opacity: 1;
   background-color: rgb(89 158 45 / var(--tw-bg-opacity));
 }
@@ -13101,8 +13101,8 @@ video {
   --tw-bg-opacity: 85%;
 }
 
-/* .fill-\[\var(--pavanity-accent)\]{
-  fill: var(--pavanity-accent);
+/* .fill-\[\var(--keshav-accent)\]{
+  fill: var(--keshav-accent);
 } */
 .fill-current {
   fill: currentColor;
@@ -14303,10 +14303,10 @@ input[type=number] {
   background-image: -webkit-linear-gradient(bottom, var(--tw-gradient-stops));
   background-image: -o-linear-gradient(bottom, var(--tw-gradient-stops));
   background-image: linear-gradient(to top, var(--tw-gradient-stops));
-  --tw-gradient-from: var(--pavanity-accent) var(--tw-gradient-from-position);
+  --tw-gradient-from: var(--keshav-accent) var(--tw-gradient-from-position);
   --tw-gradient-to: rgb(89 158 45 / 0) var(--tw-gradient-to-position);
   --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
-  --tw-gradient-to: var(--pavanity-accent) var(--tw-gradient-to-position);
+  --tw-gradient-to: var(--keshav-accent) var(--tw-gradient-to-position);
   background-size: 0% 1.5px;
   background-position: left bottom;
   background-repeat: no-repeat;
@@ -15548,7 +15548,7 @@ span.ui-slider-handle.ui-state-default.ui-corner-all {
 }
 
 .home-v5-ctagory ul::-webkit-scrollbar-thumb {
-  background: var(--pavanity-accent);
+  background: var(--keshav-accent);
   -webkit-border-radius: 20px;
   border-radius: 20px;
 }
@@ -15745,7 +15745,7 @@ span.ui-slider-handle.ui-state-default.ui-corner-all {
 }
 
 .shop1-button:hover {
-  border-color: var(--pavanity-accent);
+  border-color: var(--keshav-accent);
 }
 
 .prose ol {
@@ -15826,7 +15826,7 @@ span.ui-slider-handle.ui-state-default.ui-corner-all {
 }
 
 .quick-view-popup::-webkit-scrollbar-thumb {
-  background: var(--pavanity-accent);
+  background: var(--keshav-accent);
   -webkit-border-radius: 20px;
   border-radius: 20px;
 }
@@ -15989,7 +15989,7 @@ body.quick-view-popup-overlay::before {
   height: calc(100% - 8px);
   -webkit-border-radius: 30px;
   border-radius: 30px;
-  background: var(--pavanity-accent);
+  background: var(--keshav-accent);
   -webkit-transition: -webkit-transform 0.25s ease-in-out;
   transition: -webkit-transform 0.25s ease-in-out;
   -o-transition: transform 0.25s ease-in-out;
@@ -20310,7 +20310,7 @@ body.quick-view-popup-overlay::before {
 }
 
 .multi-range-slider .bar-inner {
-  background-color: var(--pavanity-accent) !important;
+  background-color: var(--keshav-accent) !important;
   display: flex;
   flex-grow: 1;
   flex-shrink: 1;
@@ -20338,7 +20338,7 @@ body.quick-view-popup-overlay::before {
 
 .multi-range-slider .thumb::before {
   content: '';
-  background-color: var(--pavanity-accent) !important;
+  background-color: var(--keshav-accent) !important;
   position: absolute;
   width: 15px !important;
   height: 15px !important;

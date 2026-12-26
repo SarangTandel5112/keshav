@@ -1,4 +1,4 @@
-import { businessContinuity } from '../../data/pavanity-data'
+import { businessContinuity } from '../../data/keshav-data'
 import { FiTruck, FiFileText, FiCheckCircle } from 'react-icons/fi'
 import type { ReactElement } from 'react'
 

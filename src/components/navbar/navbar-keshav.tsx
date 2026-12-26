@@ -33,7 +33,7 @@ function isActiveRoute(pathname: string, href: string): boolean {
     return pathname === href || pathname.startsWith(`${href}/`);
 }
 
-export default function NavbarPavanity() {
+export default function NavbarKeshav() {
     const location = useLocation();
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
     const [isScrolled, setIsScrolled] = useState(false);
@@ -62,27 +62,27 @@ export default function NavbarPavanity() {
         <nav
             aria-label="Main navigation"
             className={[
-                "pavanity-site-header",
+                "keshav-site-header",
                 isScrolled ? "is-sticky" : "",
                 isMobileMenuOpen ? "is-mobile-open" : "",
             ].join(" ")}
         >
-            <div className="pavanity-site-header__shell">
+            <div className="keshav-site-header__shell">
                 <div
                     className={[
-                        "pavanity-site-header__panel",
+                        "keshav-site-header__panel",
                         isHomePage && !isScrolled
-                            ? "pavanity-site-header__panel--home"
-                            : "pavanity-site-header__panel--inner",
+                            ? "keshav-site-header__panel--home"
+                            : "keshav-site-header__panel--inner",
                     ].join(" ")}
                 >
-                    <Link to="/" className="pavanity-site-brand flex items-center no-underline" aria-label="Keshav Chemical">
+                    <Link to="/" className="keshav-site-brand flex items-center no-underline" aria-label="Keshav Chemical">
                         <span className="text-xl sm:text-2xl font-bold tracking-wider uppercase text-current">
                             Keshav Chemical
                         </span>
                     </Link>
 
-                    <div className="pavanity-site-header__menu">
+                    <div className="keshav-site-header__menu">
                         {NAV_ITEMS.map((item) => {
                             if (item.href === "/products") {
                                 const isActive = isActiveRoute(
@@ -98,7 +98,7 @@ export default function NavbarPavanity() {
                                         <NavLink
                                             to={item.href}
                                             className={[
-                                                "pavanity-nav-link inline-flex items-center",
+                                                "keshav-nav-link inline-flex items-center",
                                                 isActive ? "active" : "",
                                             ].join(" ")}
                                             title={item.label}
@@ -107,15 +107,15 @@ export default function NavbarPavanity() {
                                             <span>{item.label}</span>
                                         </NavLink>
 
-                                        <div className="pavanity-nav-dropdown invisible absolute left-1/2 top-full z-50 mt-4 w-[20rem] -translate-x-1/2 translate-y-2 opacity-0 transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">
-                                            <div className="pavanity-nav-dropdown__list grid gap-1">
+                                        <div className="keshav-nav-dropdown invisible absolute left-1/2 top-full z-50 mt-4 w-[20rem] -translate-x-1/2 translate-y-2 opacity-0 transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">
+                                            <div className="keshav-nav-dropdown__list grid gap-1">
                                                 {productsData.map((category) => (
                                                     <NavLink
                                                         key={category.id}
                                                         to={`/products/${category.slug}`}
                                                         className={({ isActive }) =>
                                                             [
-                                                                "pavanity-nav-dropdown__item",
+                                                                "keshav-nav-dropdown__item",
                                                                 isActive
                                                                     ? "active"
                                                                     : "",
@@ -125,7 +125,7 @@ export default function NavbarPavanity() {
                                                         <span className="block">
                                                             {category.name}
                                                         </span>
-                                                        <span className="pavanity-nav-dropdown__tagline mt-1 block text-xs">
+                                                        <span className="keshav-nav-dropdown__tagline mt-1 block text-xs">
                                                             {category.tagline}
                                                         </span>
                                                     </NavLink>
@@ -142,7 +142,7 @@ export default function NavbarPavanity() {
                                     to={item.href}
                                     className={({ isActive }) =>
                                         [
-                                            "pavanity-nav-link",
+                                            "keshav-nav-link",
                                             isActive ? "active" : "",
                                         ].join(" ")
                                     }
@@ -155,15 +155,15 @@ export default function NavbarPavanity() {
                         })}
                     </div>
 
-                    <div className="pavanity-site-header__actions">
+                    <div className="keshav-site-header__actions">
                         <ThemeSwitcher />
 
-                        <Link to="/contact" className="pavanity-header-rfq rfq-button">
-                            <span className="pavanity-header-rfq__label">
-                                <span className="pavanity-rfq-label pavanity-rfq-label--full">Request RFQ</span>
-                                <span className="pavanity-rfq-label pavanity-rfq-label--short">RFQ</span>
+                        <Link to="/contact" className="keshav-header-rfq rfq-button">
+                            <span className="keshav-header-rfq__label">
+                                <span className="keshav-rfq-label keshav-rfq-label--full">Request RFQ</span>
+                                <span className="keshav-rfq-label keshav-rfq-label--short">RFQ</span>
                             </span>
-                            <span className="pavanity-header-rfq__icon" aria-hidden="true">
+                            <span className="keshav-header-rfq__icon" aria-hidden="true">
                                 <FiArrowUpRight />
                             </span>
                         </Link>
@@ -171,17 +171,17 @@ export default function NavbarPavanity() {
                         <button
                             type="button"
                             className={[
-                                "pavanity-nav-toggle lg:hidden",
+                                "keshav-nav-toggle lg:hidden",
                                 isMobileMenuOpen ? "is-active" : "",
                             ].join(" ")}
                             aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"}
                             aria-expanded={isMobileMenuOpen}
-                            aria-controls="pavanity-mobile-nav"
+                            aria-controls="keshav-mobile-nav"
                             onClick={() =>
                                 setIsMobileMenuOpen((open) => !open)
                             }
                         >
-                            <span className="pavanity-nav-toggle__bars">
+                            <span className="keshav-nav-toggle__bars">
                                 <span />
                                 <span />
                                 <span />
@@ -192,12 +192,12 @@ export default function NavbarPavanity() {
 
                 {isMobileMenuOpen ? (
                     <div
-                        id="pavanity-mobile-nav"
+                        id="keshav-mobile-nav"
                         className={[
-                            "pavanity-site-header__mobile",
+                            "keshav-site-header__mobile",
                             isHomePage && !isScrolled
-                                ? "pavanity-site-header__mobile--home"
-                                : "pavanity-site-header__mobile--inner",
+                                ? "keshav-site-header__mobile--home"
+                                : "keshav-site-header__mobile--inner",
                         ].join(" ")}
                     >
                         {NAV_ITEMS.map((item) => {
@@ -211,7 +211,7 @@ export default function NavbarPavanity() {
                                     <NavLink
                                         to={item.href}
                                         className={[
-                                            "pavanity-mobile-link",
+                                            "keshav-mobile-link",
                                             isActive ? "active" : "",
                                         ].join(" ")}
                                     >
@@ -220,7 +220,7 @@ export default function NavbarPavanity() {
                                     </NavLink>
 
                                     {item.href === "/products" ? (
-                                        <div className="pavanity-mobile-submenu mt-2 grid gap-1.5">
+                                        <div className="keshav-mobile-submenu mt-2 grid gap-1.5">
                                             {productsData.map((category) => (
                                                 <NavLink
                                                     key={category.id}
@@ -229,7 +229,7 @@ export default function NavbarPavanity() {
                                                         "rounded-[0.75rem] px-3 py-2 text-sm transition-colors",
                                                         isHomePage && !isScrolled
                                                             ? "text-white/80 hover:bg-white/10 hover:text-white"
-                                                            : "text-[var(--pavanity-text)] hover:bg-[var(--pavanity-surface-soft)] hover:text-[var(--pavanity-accent)] dark:text-white/80 dark:hover:bg-white/10 dark:hover:text-white",
+                                                            : "text-[var(--keshav-text)] hover:bg-[var(--keshav-surface-soft)] hover:text-[var(--keshav-accent)] dark:text-white/80 dark:hover:bg-white/10 dark:hover:text-white",
                                                     ].join(" ")}
                                                 >
                                                     {category.name}
@@ -241,12 +241,12 @@ export default function NavbarPavanity() {
                             );
                         })}
 
-                        <Link to="/contact" className="pavanity-header-rfq pavanity-header-rfq--mobile rfq-button">
-                            <span className="pavanity-header-rfq__label">
-                                <span className="pavanity-rfq-label pavanity-rfq-label--full">Request RFQ</span>
-                                <span className="pavanity-rfq-label pavanity-rfq-label--short">RFQ</span>
+                        <Link to="/contact" className="keshav-header-rfq keshav-header-rfq--mobile rfq-button">
+                            <span className="keshav-header-rfq__label">
+                                <span className="keshav-rfq-label keshav-rfq-label--full">Request RFQ</span>
+                                <span className="keshav-rfq-label keshav-rfq-label--short">RFQ</span>
                             </span>
-                            <span className="pavanity-header-rfq__icon" aria-hidden="true">
+                            <span className="keshav-header-rfq__icon" aria-hidden="true">
                                 <FiArrowUpRight />
                             </span>
                         </Link>

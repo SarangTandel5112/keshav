@@ -30,7 +30,7 @@ export default function ThemeSwitcher() {
     return (
         <button
             onClick={toggleTheme}
-            className="pavanity-theme-toggle"
+            className="keshav-theme-toggle"
             aria-label="Toggle theme"
         >
             {theme === 'light' ? (

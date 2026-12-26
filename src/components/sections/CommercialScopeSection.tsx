@@ -1,4 +1,4 @@
-import { commercialScope } from '../../data/pavanity-data'
+import { commercialScope } from '../../data/keshav-data'
 import { FiGlobe, FiTag, FiMap, FiShield } from 'react-icons/fi'
 import type { ReactElement } from 'react'
 

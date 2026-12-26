@@ -2,33 +2,33 @@ import { Route, Routes } from 'react-router-dom'
 import './App.css'
 import SeoHead from './components/SeoHead'
 
-// Pavanity Pages
-import PavanityHomeV4 from './pages/index/pavanity-home-v4'
-import AboutPavanity from './pages/inner-pages/about-pavanity'
+// Keshav Pages
+import KeshavHomeV4 from './pages/index/keshav-home-v4'
+import AboutKeshav from './pages/inner-pages/about-keshav'
 import ProductsMain from './pages/products/products-main'
 import ProductDetail from './pages/products/product-detail'
 import SingleProductDetail from './pages/products/single-product-detail'
 import QualityCompliance from './pages/inner-pages/quality-compliance'
 import PrivateLabelCustomSourcing from './pages/inner-pages/private-label-custom-sourcing'
-import ContactPavanity from './pages/inner-pages/contact-pavanity'
+import ContactKeshav from './pages/inner-pages/contact-keshav'
 
 function App() {
   return (
     <>
       <SeoHead />
       <Routes>
-          {/* Pavanity Global Website Routes */}
-          <Route path="/" element={<PavanityHomeV4/>} />
-          <Route path="/about-us" element={<AboutPavanity/>} />
+          {/* Keshav Global Website Routes */}
+          <Route path="/" element={<KeshavHomeV4/>} />
+          <Route path="/about-us" element={<AboutKeshav/>} />
           <Route path="/products" element={<ProductsMain/>} />
           <Route path="/products/:categorySlug/:productSlug" element={<SingleProductDetail/>} />
           <Route path="/products/:slug" element={<ProductDetail/>} />
           <Route path="/quality-compliance" element={<QualityCompliance/>} />
           <Route path="/private-label-custom-sourcing" element={<PrivateLabelCustomSourcing/>} />
-          <Route path="/contact" element={<ContactPavanity/>} />
+          <Route path="/contact" element={<ContactKeshav/>} />
 
           {/* Catch all - redirect to home */}
-          <Route path="*" element={<PavanityHomeV4/>} />
+          <Route path="*" element={<KeshavHomeV4/>} />
      </Routes>
     </>
   )

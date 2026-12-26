@@ -1,8 +1,8 @@
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
 
-import NavbarPavanity from "../../components/navbar/navbar-pavanity";
-import FooterPavanity from "../../components/footer/footer-pavanity";
+import NavbarKeshav from "../../components/navbar/navbar-keshav";
+import FooterKeshav from "../../components/footer/footer-keshav";
 import ScrollToTop from "../../components/scroll-to-top";
 import ContactForm from "../../components/ContactForm.tsx";
 
@@ -13,7 +13,7 @@ import { FaClock, FaEnvelope, FaGlobeAmericas } from "react-icons/fa";
 
 import Aos from "aos";
 
-export default function ContactPavanity() {
+export default function ContactKeshav() {
     useEffect(() => {
         Aos.init();
         window.scrollTo(0, 0);
@@ -21,13 +21,13 @@ export default function ContactPavanity() {
 
     return (
         <>
-            <NavbarPavanity />
+            <NavbarKeshav />
 
             <div
-                className="pavanity-page-hero bg-overlay"
+                className="keshav-page-hero bg-overlay"
                 style={{ backgroundImage: `url(${bg})` }}
             >
-                <div className="pavanity-page-hero__content">
+                <div className="keshav-page-hero__content">
                     <h1 className="text-white text-8 md:text-[40px] font-normal leading-none text-center">
                         Contact Us
                     </h1>
@@ -41,19 +41,19 @@ export default function ContactPavanity() {
                 </div>
             </div>
 
-            <div className="pavanity-page-section">
+            <div className="keshav-page-section">
                 <div className="container-fluid">
-                    <div className="pavanity-split-panel pavanity-contact-shell max-w-[1720px] mx-auto flex flex-col-reverse lg:grid lg:grid-cols-[1.08fr_0.92fr]">
+                    <div className="keshav-split-panel keshav-contact-shell max-w-[1720px] mx-auto flex flex-col-reverse lg:grid lg:grid-cols-[1.08fr_0.92fr]">
                         <div
-                            className="pavanity-split-panel__media pavanity-contact-visual hidden lg:block"
+                            className="keshav-split-panel__media keshav-contact-visual hidden lg:block"
                             data-aos="zoom-in"
                         >
                             <img className="w-full" src={contactImg} alt="Contact Keshav Chemical" />
                         </div>
 
-                        <div className="pavanity-split-panel__content pavanity-contact-content pavanity-logo-watermark-surface flex items-center py-8 sm:py-12 px-5 sm:px-12 md:px-8 lg:pr-12 lg:pl-16 2xl:pl-[140px]">
-                            <div className="pavanity-contact-intro w-full" data-aos="fade-up">
-                                <div className="pavanity-icon-panel">
+                        <div className="keshav-split-panel__content keshav-contact-content keshav-logo-watermark-surface flex items-center py-8 sm:py-12 px-5 sm:px-12 md:px-8 lg:pr-12 lg:pl-16 2xl:pl-[140px]">
+                            <div className="keshav-contact-intro w-full" data-aos="fade-up">
+                                <div className="keshav-icon-panel">
                                     <FaEnvelope className="size-16 text-white" />
                                 </div>
                                 <h2 className="leading-none font-medium mt-3 md:mt-6 text-2xl md:text-3xl">
@@ -75,56 +75,56 @@ export default function ContactPavanity() {
 
             <div className="s-pb-100">
                 <div className="container-fluid">
-                    <div className="pavanity-contact-summary-grid" data-aos="fade-up">
-                        <div className="pavanity-card-grid grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
-                            <div className="pavanity-contact-card">
-                                <div className="pavanity-contact-card__header">
-                                    <div className="pavanity-icon-panel pavanity-home-feature-card__icon">
+                    <div className="keshav-contact-summary-grid" data-aos="fade-up">
+                        <div className="keshav-card-grid grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+                            <div className="keshav-contact-card">
+                                <div className="keshav-contact-card__header">
+                                    <div className="keshav-icon-panel keshav-home-feature-card__icon">
                                         <FaEnvelope className="text-2xl" />
                                     </div>
-                                    <span className="pavanity-home-feature-card__index" aria-hidden="true">
+                                    <span className="keshav-home-feature-card__index" aria-hidden="true">
                                         01
                                     </span>
                                 </div>
-                                <div className="pavanity-contact-card__body">
+                                <div className="keshav-contact-card__body">
                                     <h4 className="text-xl font-semibold">Email</h4>
                                     <p className="text-base mt-3">info@keshavchemical.com</p>
                                 </div>
-                                <div className="pavanity-contact-card__footer" aria-hidden="true">
-                                    <span className="pavanity-contact-card__footer-line" />
-                                    <span className="pavanity-contact-card__footer-dot" />
+                                <div className="keshav-contact-card__footer" aria-hidden="true">
+                                    <span className="keshav-contact-card__footer-line" />
+                                    <span className="keshav-contact-card__footer-dot" />
                                 </div>
                             </div>
 
-                            <div className="pavanity-contact-card">
-                                <div className="pavanity-contact-card__header">
-                                    <div className="pavanity-icon-panel pavanity-home-feature-card__icon">
+                            <div className="keshav-contact-card">
+                                <div className="keshav-contact-card__header">
+                                    <div className="keshav-icon-panel keshav-home-feature-card__icon">
                                         <FaClock className="text-2xl" />
                                     </div>
-                                    <span className="pavanity-home-feature-card__index" aria-hidden="true">
+                                    <span className="keshav-home-feature-card__index" aria-hidden="true">
                                         02
                                     </span>
                                 </div>
-                                <div className="pavanity-contact-card__body">
+                                <div className="keshav-contact-card__body">
                                     <h4 className="text-xl font-semibold">Response Time</h4>
                                     <p className="text-base mt-3">24-48 working hours</p>
                                 </div>
-                                <div className="pavanity-contact-card__footer" aria-hidden="true">
-                                    <span className="pavanity-contact-card__footer-line" />
-                                    <span className="pavanity-contact-card__footer-dot" />
+                                <div className="keshav-contact-card__footer" aria-hidden="true">
+                                    <span className="keshav-contact-card__footer-line" />
+                                    <span className="keshav-contact-card__footer-dot" />
                                 </div>
                             </div>
 
-                            <div className="pavanity-contact-card">
-                                <div className="pavanity-contact-card__header">
-                                    <div className="pavanity-icon-panel pavanity-home-feature-card__icon">
+                            <div className="keshav-contact-card">
+                                <div className="keshav-contact-card__header">
+                                    <div className="keshav-icon-panel keshav-home-feature-card__icon">
                                         <FaGlobeAmericas className="text-2xl" />
                                     </div>
-                                    <span className="pavanity-home-feature-card__index" aria-hidden="true">
+                                    <span className="keshav-home-feature-card__index" aria-hidden="true">
                                         03
                                     </span>
                                 </div>
-                                <div className="pavanity-contact-card__body">
+                                <div className="keshav-contact-card__body">
                                     <h4 className="text-xl font-semibold">
                                         Business Enquiries
                                     </h4>
@@ -132,9 +132,9 @@ export default function ContactPavanity() {
                                         Open for contractors, dealers, and project networks
                                     </p>
                                 </div>
-                                <div className="pavanity-contact-card__footer" aria-hidden="true">
-                                    <span className="pavanity-contact-card__footer-line" />
-                                    <span className="pavanity-contact-card__footer-dot" />
+                                <div className="keshav-contact-card__footer" aria-hidden="true">
+                                    <span className="keshav-contact-card__footer-line" />
+                                    <span className="keshav-contact-card__footer-dot" />
                                 </div>
                             </div>
                         </div>
@@ -142,7 +142,7 @@ export default function ContactPavanity() {
                 </div>
             </div>
 
-            <FooterPavanity />
+            <FooterKeshav />
             <ScrollToTop />
         </>
     );

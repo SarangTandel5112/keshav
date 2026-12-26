@@ -1,4 +1,4 @@
-# Getting "Pavanity Global" on Google
+# Getting "Keshav Global" on Google
 
 No .env needed. The site URL is set in **one place**: `scripts/site-url.js`.
 
@@ -8,7 +8,7 @@ No .env needed. The site URL is set in **one place**: `scripts/site-url.js`.
 
 1. Open **`scripts/site-url.js`** and set `SITE_URL` to your real live site URL (no trailing slash), e.g.:
    ```js
-   export const SITE_URL = 'https://www.pavanityglobal.com';
+   export const SITE_URL = 'https://www.keshavglobal.com';
    ```
    If you use a different domain (e.g. Vercel/Netlify), use that URL.
 

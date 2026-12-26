@@ -1,4 +1,4 @@
-# ✅ PAVANITY HOME PAGE - IMPLEMENTATION COMPLETE
+# ✅ KESHAV HOME PAGE - IMPLEMENTATION COMPLETE
 
 **Date:** December 14, 2025
 **Status:** ✅ **READY FOR REVIEW**
@@ -9,21 +9,21 @@
 
 ### ✅ All Core Files Created
 
-1. **`/src/components/navbar/navbar-pavanity.tsx`** - New Pavanity Navbar
+1. **`/src/components/navbar/navbar-keshav.tsx`** - New Keshav Navbar
     - Product Divisions dropdown (6 divisions)
     - Quality & Compliance, Private Label & OEM, Global Markets, About, Contact links
     - "Request RFQ" button (desktop + mobile)
     - NO login, cart, wishlist, search
     - Sticky scroll behavior with dark mode support
 
-2. **`/src/components/footer/footer-pavanity.tsx`** - New Pavanity Footer
+2. **`/src/components/footer/footer-keshav.tsx`** - New Keshav Footer
     - Brand name & tagline section
     - Quick links (horizontal layout)
     - Motto: "Pulse. Partner. Prevail."
     - Copyright & legal links
     - Clean, minimal B2B design
 
-3. **`/src/pages/index/pavanity-home-v4.tsx`** - New Home Page
+3. **`/src/pages/index/keshav-home-v4.tsx`** - New Home Page
     - All 7 sections implemented:
         - ✅ Section 1: Hero Section
         - ✅ Section 2: Business Continuity (3 cards)
@@ -34,7 +34,7 @@
         - ✅ Section 7: Footer
 
 4. **`/src/App.tsx`** - Updated Routing
-    - New default home: `PavanityHomeV4`
+    - New default home: `KeshavHomeV4`
     - Old templates preserved for reference
 
 ---
@@ -106,7 +106,7 @@
 │  [Division   │  │  [Division   │  │  [Division   │
 │   Image]     │  │   Image]     │  │   Image]     │
 │              │  │              │  │              │
-│  Pavanity    │  │  Pavanity    │  │  Pavanity    │
+│  Keshav    │  │  Keshav    │  │  Keshav    │
 │  SpiceLine™  │  │  NatureFoods™│  │  AgroFoods™  │
 │              │  │              │  │              │
 │  Spices,     │  │  Superfoods, │  │  Dehydrated  │
@@ -120,7 +120,7 @@
 │  [Division   │  │  [Division   │  │  [Division   │
 │   Image]     │  │   Image]     │  │   Image]     │
 │              │  │              │  │              │
-│  Pavanity    │  │  Pavanity    │  │  Pavanity    │
+│  Keshav    │  │  Keshav    │  │  Keshav    │
 │  NutSpread™  │  │  SweetCane™  │  │  SnackFit™   │
 │              │  │              │  │              │
 │  Nut-Based   │  │  Natural     │  │  Roasted &   │
@@ -198,7 +198,7 @@
 │  For export supply discussions and commercial         │
 │  enquiries.                                           │
 │                                                        │
-│  export@pavanity.com                                  │
+│  export@keshav.com                                  │
 │                                                        │
 │  Response within 24–48 working hours.                 │
 │                                                        │
@@ -224,7 +224,7 @@
 ┌───────────────────────────────────────────────────────┐
 │  [Logo]                                               │
 │                                                        │
-│  PAVANITY GLOBAL                                      │
+│  KESHAV GLOBAL                                      │
 │  International Food & Ingredient Supplier             │
 │                                                        │
 │  ────────────────────────────────────────────────     │
@@ -239,7 +239,7 @@
 │                                                        │
 │  ────────────────────────────────────────────────     │
 │                                                        │
-│  © 2025 Pavanity Global. All rights reserved.        │
+│  © 2025 Keshav Global. All rights reserved.        │
 │  Privacy Policy │ Terms & Conditions │ Export...     │
 └───────────────────────────────────────────────────────┘
 ```
@@ -291,30 +291,30 @@
 ### Component Structure
 
 ```
-pavanity-home-v4.tsx
-├── NavbarPavanity
+keshav-home-v4.tsx
+├── NavbarKeshav
 ├── Hero Section
 ├── Business Continuity Section
 ├── Product Divisions Section
 ├── Commercial Scope Section
 ├── Global Markets Section
 ├── Business Enquiries Section
-├── FooterPavanity
+├── FooterKeshav
 └── ScrollToTop
 ```
 
 ### Data Source
 
-All content comes from: `/src/data/pavanity-data.ts`
+All content comes from: `/src/data/keshav-data.ts`
 
 No hardcoded text - everything is data-driven and easy to update.
 
 ### Routing
 
 ```
-/                           → PavanityHomeV4 (NEW DEFAULT)
+/                           → KeshavHomeV4 (NEW DEFAULT)
 /test-home                  → TestHome (old custom)
-/old-pavanity              → PavanityHome (old custom sections)
+/old-keshav              → KeshavHome (old custom sections)
 /old-home                  → Index (template original)
 /index-v4                  → IndexFour (template index-v4)
 ```
@@ -335,14 +335,14 @@ No hardcoded text - everything is data-driven and easy to update.
 
 ### To Replace Images:
 
-1. Add your images to `/src/assets/img/pavanity/` folder
-2. Update paths in `/src/data/pavanity-data.ts`:
+1. Add your images to `/src/assets/img/keshav/` folder
+2. Update paths in `/src/data/keshav-data.ts`:
     ```typescript
     divisions: [
         {
             id: 1,
-            name: "Pavanity SpiceLine™",
-            image: "/src/assets/img/pavanity/spiceline.jpg", // UPDATE THIS
+            name: "Keshav SpiceLine™",
+            image: "/src/assets/img/keshav/spiceline.jpg", // UPDATE THIS
             ...
         }
     ]
@@ -448,9 +448,9 @@ npm run preview
 ### New Files Created:
 
 ```
-✅ /src/components/navbar/navbar-pavanity.tsx
-✅ /src/components/footer/footer-pavanity.tsx
-✅ /src/pages/index/pavanity-home-v4.tsx
+✅ /src/components/navbar/navbar-keshav.tsx
+✅ /src/components/footer/footer-keshav.tsx
+✅ /src/pages/index/keshav-home-v4.tsx
 ```
 
 ### Files Modified:
@@ -462,7 +462,7 @@ npm run preview
 ### Files Used (No Changes):
 
 ```
-📁 /src/data/pavanity-data.ts (already exists)
+📁 /src/data/keshav-data.ts (already exists)
 📁 /src/components/scroll-to-top.tsx (reused)
 📁 /src/components/navbar/nav-menu.tsx (reused for mobile menu)
 ```
@@ -473,7 +473,7 @@ npm run preview
 
 ### 1. **Customize Colors**
 
-To match Pavanity branding exactly, update:
+To match Keshav branding exactly, update:
 
 ```
 /tailwind.config.js
@@ -495,7 +495,7 @@ Replace these files:
 All content is in:
 
 ```
-/src/data/pavanity-data.ts
+/src/data/keshav-data.ts
 ```
 
 No need to touch code - just update the data!
@@ -504,8 +504,8 @@ No need to touch code - just update the data!
 
 If you want to add more sections to the home page:
 
-1. Add the section component to `pavanity-home-v4.tsx`
-2. Add data to `pavanity-data.ts`
+1. Add the section component to `keshav-home-v4.tsx`
+2. Add data to `keshav-data.ts`
 3. Follow the same pattern as existing sections
 
 ---
@@ -548,7 +548,7 @@ If you want to add more sections to the home page:
 
 1. ⚠️ Replace placeholder images with real images
 2. ⚠️ Update logo (currently using template logo)
-3. ⚠️ Review content accuracy in pavanity-data.ts
+3. ⚠️ Review content accuracy in keshav-data.ts
 4. ⚠️ Test on your preferred browsers/devices
 
 ### What's Next (Future):
@@ -566,19 +566,19 @@ If you want to modify anything:
 
 ### Change Content:
 
-Edit: `/src/data/pavanity-data.ts`
+Edit: `/src/data/keshav-data.ts`
 
 ### Change Layout:
 
-Edit: `/src/pages/index/pavanity-home-v4.tsx`
+Edit: `/src/pages/index/keshav-home-v4.tsx`
 
 ### Change Header:
 
-Edit: `/src/components/navbar/navbar-pavanity.tsx`
+Edit: `/src/components/navbar/navbar-keshav.tsx`
 
 ### Change Footer:
 
-Edit: `/src/components/footer/footer-pavanity.tsx`
+Edit: `/src/components/footer/footer-keshav.tsx`
 
 ### Change Colors:
 
@@ -588,11 +588,11 @@ Edit: `/tailwind.config.js`
 
 ## 🎉 CONGRATULATIONS!
 
-Your Pavanity Global home page is now **LIVE and READY FOR REVIEW**!
+Your Keshav Global home page is now **LIVE and READY FOR REVIEW**!
 
 **View it at:** http://localhost:5173/
 
-All sections match your requirements from `PAVANITY_HOME_PAGE_LAYOUT_PLAN.md` ✅
+All sections match your requirements from `KESHAV_HOME_PAGE_LAYOUT_PLAN.md` ✅
 
 ---
 

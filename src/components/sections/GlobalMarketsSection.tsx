@@ -1,4 +1,4 @@
-import { globalMarkets } from '../../data/pavanity-data'
+import { globalMarkets } from '../../data/keshav-data'
 
 export default function GlobalMarketsSection() {
   return (

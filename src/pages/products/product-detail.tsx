@@ -15,8 +15,8 @@ import {
 import { getCategoryBySlug } from "../../data/products-data";
 
 // Components
-import NavbarPavanity from "../../components/navbar/navbar-pavanity";
-import FooterPavanity from "../../components/footer/footer-pavanity";
+import NavbarKeshav from "../../components/navbar/navbar-keshav";
+import FooterKeshav from "../../components/footer/footer-keshav";
 import ScrollToTop from "../../components/scroll-to-top";
 import SeoHead from "../../components/SeoHead";
 
@@ -177,7 +177,7 @@ export default function DivisionDetail() {
     if (!category) {
         return (
             <>
-                <NavbarPavanity />
+                <NavbarKeshav />
                 <div className="s-py-100 text-center">
                     <h2 className="text-3xl font-semibold">
                         Product Category Not Found
@@ -186,7 +186,7 @@ export default function DivisionDetail() {
                         <span>View All Products</span>
                     </Link>
                 </div>
-                <FooterPavanity />
+                <FooterKeshav />
             </>
         );
     }
@@ -236,17 +236,17 @@ export default function DivisionDetail() {
                 path={`/products/${slug}`}
             />
             {/* Navbar */}
-            <NavbarPavanity />
+            <NavbarKeshav />
 
-            <main className="pavanity-products-page pavanity-products-detail-page">
+            <main className="keshav-products-page keshav-products-detail-page">
             {/* ============================================ */}
             {/* BREADCRUMB SECTION */}
             {/* ============================================ */}
             <div
-                className="pavanity-page-hero pavanity-products-hero bg-overlay"
+                className="keshav-page-hero keshav-products-hero bg-overlay"
                 style={{ backgroundImage: `url(${category.bannerImage || category.image || defaultBg})` }}
             >
-                <div className="pavanity-page-hero__content pavanity-products-hero__content">
+                <div className="keshav-page-hero__content keshav-products-hero__content">
                     {/* SEO: Changed h2 to h1 — category name is the primary heading for this page */}
                     <h1 className="text-white text-8 md:text-[40px] font-normal leading-none text-center">
                         {category.name}
@@ -379,36 +379,36 @@ export default function DivisionDetail() {
             {/* ============================================ */}
             {/* AVAILABLE PRODUCTS LIST */}
             {/* ============================================ */}
-            <div className="pavanity-products-section pavanity-products-section--catalog s-py-100 dark:bg-dark-secondary">
+            <div className="keshav-products-section keshav-products-section--catalog s-py-100 dark:bg-dark-secondary">
                 <div className="container-fluid">
                     <div
-                        className="max-w-[1720px] mx-auto pavanity-products-catalog-shell pavanity-logo-watermark-surface"
+                        className="max-w-[1720px] mx-auto keshav-products-catalog-shell keshav-logo-watermark-surface"
                         data-aos="fade-up"
                         data-aos-delay="100"
                     >
-                        <div className="pavanity-products-catalog-top grid gap-6 xl:grid-cols-[minmax(0,1.04fr)_minmax(22rem,0.96fr)] xl:items-stretch">
-                            <div className="pavanity-products-catalog-intro">
-                                <div className="pavanity-icon-panel pavanity-products-catalog-intro__icon">
+                        <div className="keshav-products-catalog-top grid gap-6 xl:grid-cols-[minmax(0,1.04fr)_minmax(22rem,0.96fr)] xl:items-stretch">
+                            <div className="keshav-products-catalog-intro">
+                                <div className="keshav-icon-panel keshav-products-catalog-intro__icon">
                                     <FaLeaf className="text-2xl" />
                                 </div>
-                                <p className="pavanity-products-catalog-intro__eyebrow">Available Products</p>
+                                <p className="keshav-products-catalog-intro__eyebrow">Available Products</p>
                                 <h3 className="font-medium leading-none text-2xl md:text-3xl">
                                     Available Products
                                 </h3>
-                                <p className="pavanity-products-catalog-intro__copy">
+                                <p className="keshav-products-catalog-intro__copy">
                                     Export-ready products available for international B2B buyers,
                                     presented in a cleaner catalog view for faster evaluation and enquiry planning.
                                 </p>
                             </div>
-                            <div className="pavanity-products-catalog-summary">
-                                <div className="pavanity-products-catalog-summary__header">
-                                    <p className="pavanity-products-catalog-summary__eyebrow">Catalog Snapshot</p>
-                                    <span className="pavanity-products-catalog-summary__badge">01 Category</span>
+                            <div className="keshav-products-catalog-summary">
+                                <div className="keshav-products-catalog-summary__header">
+                                    <p className="keshav-products-catalog-summary__eyebrow">Catalog Snapshot</p>
+                                    <span className="keshav-products-catalog-summary__badge">01 Category</span>
                                 </div>
-                                <div className="pavanity-products-catalog-summary__list">
+                                <div className="keshav-products-catalog-summary__list">
                                     {availableProductsHighlights.map((item, index) => (
-                                        <div key={item.title} className="pavanity-products-catalog-summary__item">
-                                            <span className="pavanity-step-index">
+                                        <div key={item.title} className="keshav-products-catalog-summary__item">
+                                            <span className="keshav-step-index">
                                                 {String(index + 1).padStart(2, "0")}
                                             </span>
                                             <div>
@@ -422,7 +422,7 @@ export default function DivisionDetail() {
                             </div>
                         </div>
 
-                        <div className="pavanity-card-grid pavanity-products-grid grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 lg:gap-8">
+                        <div className="keshav-card-grid keshav-products-grid grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 lg:gap-8">
                             {category.products.map((product, index) => {
                                 const productSummary =
                                     product.description ??
@@ -431,11 +431,11 @@ export default function DivisionDetail() {
                                 return (
                                 <div
                                     key={product.id}
-                                    className="pavanity-product-card pavanity-products-card pavanity-products-card--compact group overflow-hidden"
+                                    className="keshav-product-card keshav-products-card keshav-products-card--compact group overflow-hidden"
                                 >
                                     {/* Product Image */}
                                     {product.image && (
-                                        <div className="pavanity-products-card__media aspect-square overflow-hidden">
+                                        <div className="keshav-products-card__media aspect-square overflow-hidden">
                                             <img
                                                 src={product.image}
                                                 alt={product.name}
@@ -444,26 +444,26 @@ export default function DivisionDetail() {
                                             />
                                         </div>
                                     )}
-                                    <div className="pavanity-products-card__content pavanity-products-card__content--compact p-4">
-                                        <div className="pavanity-products-card__meta">
-                                            <span className="pavanity-products-card__eyebrow">Export Ready</span>
-                                            <span className="pavanity-products-card__index" aria-hidden="true">
+                                    <div className="keshav-products-card__content keshav-products-card__content--compact p-4">
+                                        <div className="keshav-products-card__meta">
+                                            <span className="keshav-products-card__eyebrow">Export Ready</span>
+                                            <span className="keshav-products-card__index" aria-hidden="true">
                                                 {String(index + 1).padStart(2, "0")}
                                             </span>
                                         </div>
-                                        <h5 className="pavanity-products-card__title font-semibold text-base md:text-lg group-hover:text-primary duration-300">
+                                        <h5 className="keshav-products-card__title font-semibold text-base md:text-lg group-hover:text-primary duration-300">
                                             {product.name}
                                         </h5>
-                                        <p className="pavanity-products-card__copy pavanity-products-card__copy--compact text-sm md:text-base">
+                                        <p className="keshav-products-card__copy keshav-products-card__copy--compact text-sm md:text-base">
                                             {productSummary.length > 145
                                                 ? `${productSummary.slice(0, 145)}...`
                                                 : productSummary}
                                         </p>
-                                        <div className="pavanity-products-card__footer pavanity-products-card__footer--stacked">
-                                            <span className="pavanity-products-card__footer-line" aria-hidden="true" />
+                                        <div className="keshav-products-card__footer keshav-products-card__footer--stacked">
+                                            <span className="keshav-products-card__footer-line" aria-hidden="true" />
                                             <Link
                                                 to={`/products/${slug}/${product.slug}`}
-                                                className="pavanity-products-card__button inline-block w-full bg-primary text-white px-4 py-2 text-sm font-medium text-center"
+                                                className="keshav-products-card__button inline-block w-full bg-primary text-white px-4 py-2 text-sm font-medium text-center"
                                             >
                                                 View Product
                                             </Link>
@@ -479,7 +479,7 @@ export default function DivisionDetail() {
                             </p>
                             <Link
                                 to="/contact"
-                                className="pavanity-products-inline-button inline-block mt-4 bg-primary text-white px-8 py-3 text-base font-medium"
+                                className="keshav-products-inline-button inline-block mt-4 bg-primary text-white px-8 py-3 text-base font-medium"
                             >
                                 Request Product Specifications
                             </Link>
@@ -491,31 +491,31 @@ export default function DivisionDetail() {
             {/* ============================================ */}
             {/* APPLICATIONS SECTION */}
             {/* ============================================ */}
-            <div className="pavanity-products-section pavanity-products-section--catalog s-py-100 dark:bg-dark-secondary">
+            <div className="keshav-products-section keshav-products-section--catalog s-py-100 dark:bg-dark-secondary">
                 <div className="container-fluid">
                     <div
-                        className="pavanity-surface-card-soft pavanity-products-info-panel max-w-[1720px] mx-auto p-8 md:p-12"
+                        className="keshav-surface-card-soft keshav-products-info-panel max-w-[1720px] mx-auto p-8 md:p-12"
                         data-aos="fade-up"
                         data-aos-delay="100"
                     >
-                        <div className="pavanity-products-applications">
-                            <div className="pavanity-products-applications__header flex items-center gap-3 mb-4">
-                                <div className="pavanity-icon-panel pavanity-products-section-icon">
+                        <div className="keshav-products-applications">
+                            <div className="keshav-products-applications__header flex items-center gap-3 mb-4">
+                                <div className="keshav-icon-panel keshav-products-section-icon">
                                     <FaLeaf className="size-10 text-white" />
                                 </div>
                                 <h4 className="font-semibold text-xl md:text-2xl">
                                     Target Applications
                                 </h4>
                             </div>
-                            <ul className="pavanity-products-applications-grid">
+                            <ul className="keshav-products-applications-grid">
                                 {details.applications.map(
                                     (app: string, index: number) => (
                                         <li
                                             key={index}
-                                            className="pavanity-products-application-card"
+                                            className="keshav-products-application-card"
                                         >
-                                            <div className="pavanity-products-application-card__header">
-                                                <span className="pavanity-products-application-card__check" aria-hidden="true">
+                                            <div className="keshav-products-application-card__header">
+                                                <span className="keshav-products-application-card__check" aria-hidden="true">
                                                     <svg
                                                         className="w-4 h-4"
                                                         fill="currentColor"
@@ -528,16 +528,16 @@ export default function DivisionDetail() {
                                                         />
                                                     </svg>
                                                 </span>
-                                                <span className="pavanity-products-application-card__index" aria-hidden="true">
+                                                <span className="keshav-products-application-card__index" aria-hidden="true">
                                                     {String(index + 1).padStart(2, "0")}
                                                 </span>
                                             </div>
-                                            <p className="pavanity-products-application-card__copy text-base md:text-lg">
+                                            <p className="keshav-products-application-card__copy text-base md:text-lg">
                                                 {app}
                                             </p>
-                                            <div className="pavanity-products-application-card__footer" aria-hidden="true">
-                                                <span className="pavanity-products-application-card__footer-line" />
-                                                <span className="pavanity-products-application-card__footer-dot" />
+                                            <div className="keshav-products-application-card__footer" aria-hidden="true">
+                                                <span className="keshav-products-application-card__footer-line" />
+                                                <span className="keshav-products-application-card__footer-dot" />
                                             </div>
                                         </li>
                                     )
@@ -551,7 +551,7 @@ export default function DivisionDetail() {
             {/* ============================================ */}
             {/* QUALITY & PACKAGING SECTION */}
             {/* ============================================ */}
-            <div className="pavanity-products-section pavanity-products-section--compliance s-pb-100">
+            <div className="keshav-products-section keshav-products-section--compliance s-pb-100">
                 <div className="container-fluid">
                     <div
                         className="max-w-[1720px] mx-auto grid lg:grid-cols-2 gap-8"
@@ -559,9 +559,9 @@ export default function DivisionDetail() {
                         data-aos-delay="100"
                     >
                         {/* Quality Standards */}
-                        <div className="pavanity-products-info-panel p-8 md:p-10 bg-white dark:bg-title border border-title/10 dark:border-white/10 rounded-[10px]">
+                        <div className="keshav-products-info-panel p-8 md:p-10 bg-white dark:bg-title border border-title/10 dark:border-white/10 rounded-[10px]">
                             <div className="flex items-center gap-3 mb-4">
-                                <div className="pavanity-icon-panel pavanity-products-section-icon">
+                                <div className="keshav-icon-panel keshav-products-section-icon">
                                     <FaShieldAlt className="size-10 text-white" />
                                 </div>
                                 <h4 className="font-semibold text-xl md:text-2xl">
@@ -574,9 +574,9 @@ export default function DivisionDetail() {
                         </div>
 
                         {/* Packaging Options */}
-                        <div className="pavanity-products-info-panel p-8 md:p-10 bg-white dark:bg-title border border-title/10 dark:border-white/10 rounded-[10px]">
+                        <div className="keshav-products-info-panel p-8 md:p-10 bg-white dark:bg-title border border-title/10 dark:border-white/10 rounded-[10px]">
                             <div className="flex items-center gap-3 mb-4">
-                                <div className="pavanity-icon-panel pavanity-products-section-icon">
+                                <div className="keshav-icon-panel keshav-products-section-icon">
                                     <FaCertificate className="size-10 text-white" />
                                 </div>
                                 <h4 className="font-semibold text-xl md:text-2xl">
@@ -594,10 +594,10 @@ export default function DivisionDetail() {
             {/* ============================================ */}
             {/* BUSINESS ENQUIRY CTA */}
             {/* ============================================ */}
-            <div className="pavanity-products-section s-pb-100">
+            <div className="keshav-products-section s-pb-100">
                 <div className="container-fluid">
                     <div
-                        className="pavanity-cta-panel pavanity-products-cta-panel max-w-3xl mx-auto text-center p-8 md:p-12 rounded-[10px]"
+                        className="keshav-cta-panel keshav-products-cta-panel max-w-3xl mx-auto text-center p-8 md:p-12 rounded-[10px]"
                         data-aos="fade-up"
                         data-aos-delay="100"
                     >
@@ -611,7 +611,7 @@ export default function DivisionDetail() {
                         </p>
                         <Link
                             to="/contact"
-                            className="pavanity-products-cta-panel__button pavanity-products-cta-panel__button--light inline-block mt-6 bg-white text-primary px-8 py-4 text-base md:text-lg font-semibold rounded-[5px] hover:bg-opacity-90 duration-300"
+                            className="keshav-products-cta-panel__button keshav-products-cta-panel__button--light inline-block mt-6 bg-white text-primary px-8 py-4 text-base md:text-lg font-semibold rounded-[5px] hover:bg-opacity-90 duration-300"
                         >
                             Request Business Enquiry
                         </Link>
@@ -622,7 +622,7 @@ export default function DivisionDetail() {
             </main>
 
             {/* Footer */}
-            <FooterPavanity />
+            <FooterKeshav />
 
             {/* Scroll to Top */}
             <ScrollToTop />

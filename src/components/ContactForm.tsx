@@ -91,12 +91,12 @@ export default function ContactForm() {
     };
 
     return (
-        <form onSubmit={handleSubmit} className="pavanity-form-grid">
+        <form onSubmit={handleSubmit} className="keshav-form-grid">
 
 {/* Full Name */}
-<div className="pavanity-form-field">
-<label className="pavanity-form-label">
-Full Name <span className="pavanity-form-required">*</span>
+<div className="keshav-form-field">
+<label className="keshav-form-label">
+Full Name <span className="keshav-form-required">*</span>
 </label>
 
 <input
@@ -105,19 +105,19 @@ name="fullname"
 placeholder="Enter your full name"
 value={formData.fullname}
 onChange={handleChange}
-className="pavanity-form-control"
+className="keshav-form-control"
 />
 
 {errors.fullname && (
-<p className="pavanity-form-error">{errors.fullname}</p>
+<p className="keshav-form-error">{errors.fullname}</p>
 )}
 
 </div>
 
 {/* Country */}
-<div className="pavanity-form-field">
-<label className="pavanity-form-label">
-Country <span className="pavanity-form-required">*</span>
+<div className="keshav-form-field">
+<label className="keshav-form-label">
+Country <span className="keshav-form-required">*</span>
 </label>
 
 <input
@@ -126,19 +126,19 @@ name="country"
 placeholder="Enter where are you from"
 value={formData.country}
 onChange={handleChange}
-className="pavanity-form-control"
+className="keshav-form-control"
 />
 
 {errors.country && (
-<p className="pavanity-form-error">{errors.country}</p>
+<p className="keshav-form-error">{errors.country}</p>
 )}
 
 </div>
 
 {/* Email */}
-<div className="pavanity-form-field">
-<label className="pavanity-form-label">
-Email <span className="pavanity-form-required">*</span>
+<div className="keshav-form-field">
+<label className="keshav-form-label">
+Email <span className="keshav-form-required">*</span>
 </label>
 
 <input
@@ -147,19 +147,19 @@ name="email"
 placeholder="Enter your email address"
 value={formData.email}
 onChange={handleChange}
-className="pavanity-form-control"
+className="keshav-form-control"
 />
 
 {errors.email && (
-<p className="pavanity-form-error">{errors.email}</p>
+<p className="keshav-form-error">{errors.email}</p>
 )}
 
 </div>
 
 {/* Phone */}
-<div className="pavanity-form-field">
-<label className="pavanity-form-label">
-Phone Number <span className="pavanity-form-required">*</span>
+<div className="keshav-form-field">
+<label className="keshav-form-label">
+Phone Number <span className="keshav-form-required">*</span>
 </label>
 
 <PhoneInput
@@ -171,30 +171,30 @@ onChange={(phone) => {
 setFormData((current) => ({ ...current, phone }));
 setErrors((current) => ({ ...current, phone: "" }));
 }}
-inputClass="pavanity-phone-field__input"
-buttonClass="pavanity-phone-field__button"
-containerClass="pavanity-phone-field"
-dropdownClass="pavanity-phone-field__dropdown"
-searchClass="pavanity-phone-field__search"
+inputClass="keshav-phone-field__input"
+buttonClass="keshav-phone-field__button"
+containerClass="keshav-phone-field"
+dropdownClass="keshav-phone-field__dropdown"
+searchClass="keshav-phone-field__search"
 />
 
 {errors.phone && (
-<p className="pavanity-form-error">{errors.phone}</p>
+<p className="keshav-form-error">{errors.phone}</p>
 )}
 
 </div>
 
 {/* Product */}
-<div className="pavanity-form-field pavanity-form-field--full">
-<label className="pavanity-form-label">
-Product of Interest <span className="pavanity-form-required">*</span>
+<div className="keshav-form-field keshav-form-field--full">
+<label className="keshav-form-label">
+Product of Interest <span className="keshav-form-required">*</span>
 </label>
 
 <select
 name="product"
 value={formData.product}
 onChange={handleChange}
-className="pavanity-form-control"
+className="keshav-form-control"
 >
 
 <option value="">Select Product category</option>
@@ -208,15 +208,15 @@ className="pavanity-form-control"
 </select>
 
 {errors.product && (
-<p className="pavanity-form-error">{errors.product}</p>
+<p className="keshav-form-error">{errors.product}</p>
 )}
 
 </div>
 
 {/* Message */}
-<div className="pavanity-form-field pavanity-form-field--full">
-<label className="pavanity-form-label">
-Your Enquiry <span className="pavanity-form-required">*</span>
+<div className="keshav-form-field keshav-form-field--full">
+<label className="keshav-form-label">
+Your Enquiry <span className="keshav-form-required">*</span>
 </label>
 
 <textarea
@@ -225,18 +225,18 @@ placeholder="Write your enquiry"
 value={formData.enquiry}
 onChange={handleChange}
 rows={4}
-className="pavanity-form-control pavanity-form-control--textarea"
+className="keshav-form-control keshav-form-control--textarea"
 />
 
 {errors.enquiry && (
-<p className="pavanity-form-error">{errors.enquiry}</p>
+<p className="keshav-form-error">{errors.enquiry}</p>
 )}
 
 </div>
 
 <button
 type="submit"
-className="pavanity-form-submit pavanity-form-field--full"
+className="keshav-form-submit keshav-form-field--full"
 >
 Submit Enquiry
 </button>

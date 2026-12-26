@@ -18,7 +18,7 @@ import {
     footerQuickLinks,
     officeLocations,
     socialMedia,
-} from "../../data/pavanity-data";
+} from "../../data/keshav-data";
 
 type SocialIconName = "facebook" | "instagram" | "linkedin" | "twitter" | "whatsapp";
 
@@ -39,30 +39,30 @@ function getSocialIcon(iconName: SocialIconName) {
     }
 }
 
-export default function FooterPavanity() {
+export default function FooterKeshav() {
     return (
-        <footer className="pavanity-site-footer">
+        <footer className="keshav-site-footer">
             <div className="container-fluid">
                 <div className="max-w-[1720px] mx-auto">
-                    <div className="pavanity-site-footer__grid">
-                        <div className="pavanity-site-footer__brand">
+                    <div className="keshav-site-footer__grid">
+                        <div className="keshav-site-footer__brand">
                             <h3 className="text-xl sm:text-2xl font-bold tracking-wider uppercase text-white mb-4">
                                 Keshav Chemical
                             </h3>
 
-                            <p className="pavanity-site-footer__headline">
+                            <p className="keshav-site-footer__headline">
                                 Construction Chemicals &
                                 <span>Tile Fixing Solutions</span>
                             </p>
 
-                            <p className="pavanity-site-footer__copy">
+                            <p className="keshav-site-footer__copy">
                                 {footerContent.description}
                             </p>
                         </div>
 
                         <div>
-                            <p className="pavanity-site-footer__eyebrow">Inquiry</p>
-                            <div className="pavanity-site-footer__meta">
+                            <p className="keshav-site-footer__eyebrow">Inquiry</p>
+                            <div className="keshav-site-footer__meta">
                                 <a href={`mailto:${contactInfo.email}`}>
                                     {contactInfo.email}
                                 </a>
@@ -75,7 +75,7 @@ export default function FooterPavanity() {
                                 </a>
                             </div>
 
-                            <div className="pavanity-site-footer__socials">
+                            <div className="keshav-site-footer__socials">
                                 {socialMedia.map((social) => (
                                     <a
                                         key={social.name}
@@ -83,7 +83,7 @@ export default function FooterPavanity() {
                                         target="_blank"
                                         rel="noreferrer"
                                         aria-label={social.name}
-                                        className="pavanity-site-footer__social-link"
+                                        className="keshav-site-footer__social-link"
                                     >
                                         {getSocialIcon(social.icon as SocialIconName)}
                                     </a>
@@ -92,7 +92,7 @@ export default function FooterPavanity() {
                         </div>
 
                         <div>
-                            <p className="pavanity-site-footer__eyebrow">Quick Links</p>
+                            <p className="keshav-site-footer__eyebrow">Quick Links</p>
                             <div className="mt-4 grid gap-3">
                                 {footerQuickLinks.map((link) => (
                                     <Link
@@ -107,11 +107,11 @@ export default function FooterPavanity() {
                         </div>
                     </div>
 
-                    <div className="pavanity-site-footer__presence">
+                    <div className="keshav-site-footer__presence">
                         {officeLocations.map((location) => (
                             <div
                                 key={location.id}
-                                className="pavanity-site-footer__presence-card"
+                                className="keshav-site-footer__presence-card"
                             >
                                 <h5>{location.country}</h5>
                                 <p>{location.address}</p>
@@ -119,13 +119,13 @@ export default function FooterPavanity() {
                         ))}
                     </div>
 
-                    <div className="pavanity-site-footer__bottom">
-                        <p className="pavanity-site-footer__copyright">
+                    <div className="keshav-site-footer__bottom">
+                        <p className="keshav-site-footer__copyright">
                             {footerContent.copyright}
                         </p>
 
                         <nav aria-label="Footer navigation">
-                            <ul className="pavanity-site-footer__nav">
+                            <ul className="keshav-site-footer__nav">
                                 {footerQuickLinks.map((link) => (
                                     <li key={link.path}>
                                         <Link to={link.path}>{link.name}</Link>
@@ -135,7 +135,7 @@ export default function FooterPavanity() {
                         </nav>
 
                         {footerLegalLinks.length > 0 ? (
-                            <div className="pavanity-site-footer__legal">
+                            <div className="keshav-site-footer__legal">
                                 {footerLegalLinks.map((link) => (
                                     <Link key={link.path} to={link.path}>
                                         {link.name}

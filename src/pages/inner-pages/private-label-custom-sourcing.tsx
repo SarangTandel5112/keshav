@@ -8,8 +8,8 @@ import bg from '../../assets/img/private-label-new-banner.jpg'
 import { FaTag, FaCog, FaFileContract, FaShippingFast } from 'react-icons/fa'
 
 // Components 
-import NavbarPavanity from "../../components/navbar/navbar-pavanity";
-import FooterPavanity from "../../components/footer/footer-pavanity";
+import NavbarKeshav from "../../components/navbar/navbar-keshav";
+import FooterKeshav from "../../components/footer/footer-keshav";
 import ScrollToTop from "../../components/scroll-to-top";
 
 import Aos from "aos";
@@ -79,13 +79,13 @@ export default function PrivateLabelCustomSourcing() {
   return (
     <>
         {/* Navbar */}
-        <NavbarPavanity/>
+        <NavbarKeshav/>
 
         {/* ============================================ */}
         {/* BREADCRUMB SECTION */}
         {/* ============================================ */}
-        <div className="pavanity-page-hero bg-overlay" style={{backgroundImage:`url(${bg})`}}>
-            <div className="pavanity-page-hero__content">
+        <div className="keshav-page-hero bg-overlay" style={{backgroundImage:`url(${bg})`}}>
+            <div className="keshav-page-hero__content">
                 <h1 className="text-white text-8 md:text-[40px] font-normal leading-none text-center">Private Label & Custom Sourcing</h1>
                 <ul className="flex items-center justify-center gap-[10px] text-base md:text-lg leading-none font-normal text-white mt-3 md:mt-4 flex-wrap">
                     <li><Link to="/">Home</Link></li>
@@ -98,35 +98,35 @@ export default function PrivateLabelCustomSourcing() {
         {/* ============================================ */}
         {/* MAIN CONTENT SECTION */}
         {/* ============================================ */}
-        <div className="pavanity-page-section">
+        <div className="keshav-page-section">
             <div className="container-fluid" data-aos="fade-up" data-aos-delay="100">
                 <div className="max-w-[1720px] mx-auto">
 
                     {/* Content Section */}
-                    <div className="pavanity-private-intro-shell pavanity-logo-watermark-surface mb-12 md:mb-16">
-                        <div className="pavanity-private-intro-top grid gap-6 xl:grid-cols-[minmax(0,1.12fr)_minmax(22rem,0.88fr)] xl:items-stretch">
-                            <div className="pavanity-private-intro-panel">
-                                <div className="pavanity-icon-panel pavanity-private-intro-panel__icon">
+                    <div className="keshav-private-intro-shell keshav-logo-watermark-surface mb-12 md:mb-16">
+                        <div className="keshav-private-intro-top grid gap-6 xl:grid-cols-[minmax(0,1.12fr)_minmax(22rem,0.88fr)] xl:items-stretch">
+                            <div className="keshav-private-intro-panel">
+                                <div className="keshav-icon-panel keshav-private-intro-panel__icon">
                                     <FaTag className="text-2xl" />
                                 </div>
-                                <p className="pavanity-private-intro-panel__eyebrow">Private Label Supply</p>
+                                <p className="keshav-private-intro-panel__eyebrow">Private Label Supply</p>
                                 <h2 className="font-medium leading-none text-2xl md:text-3xl lg:text-4xl">
                                     Private Label Chemical Supply & Custom Product Sourcing
                                 </h2>
-                                <p className="pavanity-private-intro-panel__copy mt-4 text-base md:text-lg">
+                                <p className="keshav-private-intro-panel__copy mt-4 text-base md:text-lg">
                                     Keshav Chemical supports private label development and custom product formulation for construction B2B partners, dealers, and builders. Our manufacturing operations are structured to meet partner specifications, building quality standards, and market regulations.
                                 </p>
                             </div>
 
-                            <div className="pavanity-private-intro-summary">
-                                <div className="pavanity-private-intro-summary__header">
-                                    <p className="pavanity-private-intro-summary__eyebrow">Capability Matrix</p>
-                                    <span className="pavanity-private-intro-summary__badge">04 Modules</span>
+                            <div className="keshav-private-intro-summary">
+                                <div className="keshav-private-intro-summary__header">
+                                    <p className="keshav-private-intro-summary__eyebrow">Capability Matrix</p>
+                                    <span className="keshav-private-intro-summary__badge">04 Modules</span>
                                 </div>
-                                <div className="pavanity-private-intro-summary__list">
+                                <div className="keshav-private-intro-summary__list">
                                     {privateLabelCapabilities.map((capability, index) => (
-                                        <div key={capability.title} className="pavanity-private-intro-summary__item">
-                                            <span className="pavanity-step-index">
+                                        <div key={capability.title} className="keshav-private-intro-summary__item">
+                                            <span className="keshav-step-index">
                                                 {String(index + 1).padStart(2, "0")}
                                             </span>
                                             <div>
@@ -149,10 +149,10 @@ export default function PrivateLabelCustomSourcing() {
         {/* ============================================ */}
         <div className="s-pb-100 dark:bg-dark-secondary">
             <div className="container-fluid">
-                <div className="pavanity-private-capabilities-shell pavanity-logo-watermark-surface max-w-[1720px] mx-auto">
+                <div className="keshav-private-capabilities-shell keshav-logo-watermark-surface max-w-[1720px] mx-auto">
 
                     {/* Section Header */}
-                    <div className="pavanity-section-intro mb-8 md:mb-12" data-aos="fade-up" data-aos-delay="100">
+                    <div className="keshav-section-intro mb-8 md:mb-12" data-aos="fade-up" data-aos-delay="100">
                         <h3 className="font-medium leading-none text-2xl md:text-3xl">
                             Our Private Label & Sourcing Capabilities
                         </h3>
@@ -163,34 +163,34 @@ export default function PrivateLabelCustomSourcing() {
 
                     {/* Services Grid - 4 Cards */}
                     <div
-                        className="pavanity-card-grid pavanity-home-feature-grid grid sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8"
+                        className="keshav-card-grid keshav-home-feature-grid grid sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8"
                         data-aos="fade-up"
                         data-aos-delay="300"
                     >
                         {privateLabelCapabilities.map((capability, index) => (
                             <div
                                 key={capability.title}
-                                className="pavanity-feature-card pavanity-home-feature-card pavanity-home-feature-card--continuity"
+                                className="keshav-feature-card keshav-home-feature-card keshav-home-feature-card--continuity"
                             >
-                                <div className="pavanity-home-feature-card__header">
-                                    <div className="pavanity-icon-panel pavanity-home-feature-card__icon">
+                                <div className="keshav-home-feature-card__header">
+                                    <div className="keshav-icon-panel keshav-home-feature-card__icon">
                                         {capability.icon}
                                     </div>
-                                    <span className="pavanity-home-feature-card__index" aria-hidden="true">
+                                    <span className="keshav-home-feature-card__index" aria-hidden="true">
                                         {String(index + 1).padStart(2, "0")}
                                     </span>
                                 </div>
-                                <div className="pavanity-home-feature-card__body">
-                                    <h4 className="pavanity-card-title text-xl md:text-2xl font-semibold">
+                                <div className="keshav-home-feature-card__body">
+                                    <h4 className="keshav-card-title text-xl md:text-2xl font-semibold">
                                         {capability.title}
                                     </h4>
-                                    <p className="pavanity-card-copy mt-4 text-sm md:text-base">
+                                    <p className="keshav-card-copy mt-4 text-sm md:text-base">
                                         {capability.description}
                                     </p>
                                 </div>
-                                <div className="pavanity-home-feature-card__footer" aria-hidden="true">
-                                    <span className="pavanity-home-feature-card__footer-line" />
-                                    <span className="pavanity-home-feature-card__footer-dot" />
+                                <div className="keshav-home-feature-card__footer" aria-hidden="true">
+                                    <span className="keshav-home-feature-card__footer-line" />
+                                    <span className="keshav-home-feature-card__footer-dot" />
                                 </div>
                             </div>
                         ))}
@@ -208,7 +208,7 @@ export default function PrivateLabelCustomSourcing() {
                 <div className="max-w-[1720px] mx-auto">
 
                     {/* Section Header */}
-                    <div className="pavanity-section-intro mb-8 md:mb-12" data-aos="fade-up" data-aos-delay="100">
+                    <div className="keshav-section-intro mb-8 md:mb-12" data-aos="fade-up" data-aos-delay="100">
                         <h3 className="font-medium leading-none text-2xl md:text-3xl">
                             How Private Label Sourcing Works
                         </h3>
@@ -219,39 +219,39 @@ export default function PrivateLabelCustomSourcing() {
 
                     {/* Process Steps - 5 Steps */}
                     <div
-                        className="pavanity-private-timeline max-w-[1320px] mx-auto"
+                        className="keshav-private-timeline max-w-[1320px] mx-auto"
                         data-aos="fade-up"
                         data-aos-delay="300"
                     >
                         {privateLabelProcessSteps.map((step, index) => (
                             <div
                                 key={step.title}
-                                className={`pavanity-private-timeline__item ${
+                                className={`keshav-private-timeline__item ${
                                     index % 2 === 0
-                                        ? "pavanity-private-timeline__item--left"
-                                        : "pavanity-private-timeline__item--right"
+                                        ? "keshav-private-timeline__item--left"
+                                        : "keshav-private-timeline__item--right"
                                 }`}
                             >
-                                <div className="pavanity-private-timeline__marker">
-                                    <div className="pavanity-step-index">
+                                <div className="keshav-private-timeline__marker">
+                                    <div className="keshav-step-index">
                                         {String(index + 1).padStart(2, "0")}
                                     </div>
                                 </div>
-                                <div className="pavanity-process-card pavanity-private-process-card pavanity-private-timeline__card">
-                                    <div className="pavanity-private-process-card__header">
-                                        <span className="pavanity-private-process-card__eyebrow">Step</span>
+                                <div className="keshav-process-card keshav-private-process-card keshav-private-timeline__card">
+                                    <div className="keshav-private-process-card__header">
+                                        <span className="keshav-private-process-card__eyebrow">Step</span>
                                     </div>
-                                    <div className="pavanity-private-process-card__body">
-                                        <h4 className="pavanity-private-process-card__title text-xl md:text-2xl font-semibold">
+                                    <div className="keshav-private-process-card__body">
+                                        <h4 className="keshav-private-process-card__title text-xl md:text-2xl font-semibold">
                                             {step.title}
                                         </h4>
-                                        <p className="pavanity-private-process-card__copy text-base md:text-lg">
+                                        <p className="keshav-private-process-card__copy text-base md:text-lg">
                                             {step.description}
                                         </p>
                                     </div>
-                                    <div className="pavanity-private-process-card__footer" aria-hidden="true">
-                                        <span className="pavanity-private-process-card__footer-line" />
-                                        <span className="pavanity-private-process-card__footer-dot" />
+                                    <div className="keshav-private-process-card__footer" aria-hidden="true">
+                                        <span className="keshav-private-process-card__footer-line" />
+                                        <span className="keshav-private-process-card__footer-dot" />
                                     </div>
                                 </div>
                             </div>
@@ -268,7 +268,7 @@ export default function PrivateLabelCustomSourcing() {
         <div className="s-py-100">
             <div className="container-fluid">
                 <div className="max-w-3xl mx-auto text-center" data-aos="fade-up" data-aos-delay="100">
-                    <div className="pavanity-cta-panel">
+                    <div className="keshav-cta-panel">
                         <h4 className="text-xl md:text-2xl lg:text-3xl font-semibold">
                             Request Private Label Sourcing Enquiry
                         </h4>
@@ -287,7 +287,7 @@ export default function PrivateLabelCustomSourcing() {
         </div>
 
         {/* Footer */}
-        <FooterPavanity/>
+        <FooterKeshav/>
 
         {/* Scroll to Top */}
         <ScrollToTop/>

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { businessEnquiries } from '../../data/pavanity-data'
+import { businessEnquiries } from '../../data/keshav-data'
 import { FiMail, FiClock } from 'react-icons/fi'
 
 export default function BusinessEnquiriesSection() {

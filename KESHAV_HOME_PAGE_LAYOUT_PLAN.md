@@ -1,11 +1,11 @@
-# Pavanity Global - Home Page & Layout Design Plan
+# Keshav Global - Home Page & Layout Design Plan
 ## Client Presentation Document (UPDATED WITH FINAL CONTENT)
 
 ---
 
 ## 📋 DOCUMENT OVERVIEW
 
-**Project:** Pavanity Global B2B Website
+**Project:** Keshav Global B2B Website
 **Page:** Home Page (Landing Page)
 **Design Approach:** Minimal, Clean, Corporate, Neutral
 **Target Audience:** International B2B Buyers (Food Importers, Distributors, Private Label Buyers, HoReCa)
@@ -58,7 +58,7 @@ BACKGROUND:
 ```
 ┌────────────────────────────────────────────────────────────────────────┐
 │  [LOGO]          Product Divisions ▾  │  Quality & Compliance  │       │
-│  Pavanity        Private Label & OEM  │  Global Markets        │       │
+│  Keshav        Private Label & OEM  │  Global Markets        │       │
 │  Global          About                │  Contact               │       │
 │                                                         [Request RFQ]   │
 └────────────────────────────────────────────────────────────────────────┘
@@ -67,7 +67,7 @@ BACKGROUND:
 ### 1.2 Navigation Components
 
 #### Logo (Left Side)
-- **Content:** "Pavanity Global"
+- **Content:** "Keshav Global"
 - **Tagline (optional below logo):** "International Food & Ingredient Supplier"
 - **Style:** Simple, professional wordmark
 - **Color:** Dark text on white background (light mode) / White text on dark background (sticky scroll)
@@ -75,12 +75,12 @@ BACKGROUND:
 #### Navigation Menu (Center/Right)
 
 **PRODUCT DIVISIONS** (Dropdown or Mega Menu)
-- Pavanity SpiceLine™
-- Pavanity NatureFoods™
-- Pavanity AgroFoods™
-- Pavanity NutSpread™
-- Pavanity SweetCane™
-- Pavanity SnackFit™
+- Keshav SpiceLine™
+- Keshav NatureFoods™
+- Keshav AgroFoods™
+- Keshav NutSpread™
+- Keshav SweetCane™
+- Keshav SnackFit™
 
 **QUALITY & COMPLIANCE** (Single Link)
 - Links to: Quality & Compliance page
@@ -122,7 +122,7 @@ BACKGROUND:
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────┐
-│                    PAVANITY GLOBAL                                       │
+│                    KESHAV GLOBAL                                       │
 │           International Food & Ingredient Supplier                       │
 │                                                                          │
 │  ┌────────────────────────────────────────────────────────────────────┐ │
@@ -135,7 +135,7 @@ BACKGROUND:
 │                                                                          │
 │  Pulse. Partner. Prevail.                                               │
 │                                                                          │
-│  © 2025 Pavanity Global. All rights reserved.                           │
+│  © 2025 Keshav Global. All rights reserved.                           │
 │  Privacy Policy | Terms & Conditions | Export Compliance                │
 └─────────────────────────────────────────────────────────────────────────┘
 ```
@@ -143,7 +143,7 @@ BACKGROUND:
 ### 2.2 Footer Content (Client-Approved)
 
 #### Top Section
-- **Brand Name:** PAVANITY GLOBAL
+- **Brand Name:** KESHAV GLOBAL
 - **Tagline:** International Food & Ingredient Supplier
 
 #### Quick Links (Horizontal List)
@@ -158,7 +158,7 @@ BACKGROUND:
 - **"Pulse. Partner. Prevail."**
 
 #### Bottom Bar
-- Copyright: "© 2025 Pavanity Global. All rights reserved."
+- Copyright: "© 2025 Keshav Global. All rights reserved."
 - Legal links: Privacy Policy | Terms & Conditions | Export Compliance
 
 ### 2.3 Footer Styling
@@ -288,7 +288,7 @@ Export-ready supply supporting structured B2B and HoReCa requirements across int
 │  ┌────────┐  ┌────────┐  ┌────────┐                      │
 │  │[IMAGE] │  │[IMAGE] │  │[IMAGE] │                      │
 │  │        │  │        │  │        │                      │
-│  │Pavanity│  │Pavanity│  │Pavanity│                      │
+│  │Keshav│  │Keshav│  │Keshav│                      │
 │  │Spice   │  │Nature  │  │Agro    │                      │
 │  │Line™   │  │Foods™  │  │Foods™  │                      │
 │  │        │  │        │  │        │                      │
@@ -301,7 +301,7 @@ Export-ready supply supporting structured B2B and HoReCa requirements across int
 │                                                            │
 │  ┌────────┐  ┌────────┐  ┌────────┐                      │
 │  │[IMAGE] │  │[IMAGE] │  │[IMAGE] │                      │
-│  │Pavanity│  │Pavanity│  │Pavanity│                      │
+│  │Keshav│  │Keshav│  │Keshav│                      │
 │  │Nut     │  │Sweet   │  │Snack   │                      │
 │  │Spread™ │  │Cane™   │  │Fit™    │                      │
 │  │        │  │        │  │        │                      │
@@ -321,28 +321,28 @@ Export supply across core food and ingredient categories.
 
 **Six Product Divisions:**
 
-1. **Pavanity SpiceLine™**
+1. **Keshav SpiceLine™**
    - Spices, Masalas & Seasonings
 
-2. **Pavanity NatureFoods™**
+2. **Keshav NatureFoods™**
    - Superfoods, Seeds & Plant Ingredients
 
-3. **Pavanity AgroFoods™**
+3. **Keshav AgroFoods™**
    - Dehydrated Vegetables & Ingredients
 
-4. **Pavanity NutSpread™**
+4. **Keshav NutSpread™**
    - Nut-Based Spreads
 
-5. **Pavanity SweetCane™**
+5. **Keshav SweetCane™**
    - Natural Sweeteners
 
-6. **Pavanity SnackFit™**
+6. **Keshav SnackFit™**
    - Roasted & Functional Snacks
 
 #### Card Components
 Each division card contains:
 1. **Image:** Clean product photo or category image (neutral background, professional)
-2. **Division Name:** "Pavanity [Name]™" (with ™ symbol)
+2. **Division Name:** "Keshav [Name]™" (with ™ symbol)
 3. **Short Description:** As listed above
 4. **CTA Button:** "Explore Products →" or "View Range →"
 
@@ -457,7 +457,7 @@ Serving food businesses across key global regions.
 │        For export supply discussions and commercial        │
 │                        enquiries.                          │
 │                                                            │
-│                Email: export@pavanity.com                  │
+│                Email: export@keshav.com                  │
 │                                                            │
 │            Response within 24–48 working hours.            │
 │                                                            │
@@ -472,7 +472,7 @@ Serving food businesses across key global regions.
 For export supply discussions and commercial enquiries.
 
 **Email:**
-export@pavanity.com
+export@keshav.com
 
 **Response Commitment:**
 Response within 24–48 working hours.
@@ -493,7 +493,7 @@ Request RFQ (Button)
 *(Already detailed in Part 2 above)*
 
 Content summary:
-- PAVANITY GLOBAL – International Food & Ingredient Supplier
+- KESHAV GLOBAL – International Food & Ingredient Supplier
 - Quick Links: Product Divisions | Quality & Compliance | Private Label & OEM | Global Markets | About | Contact
 - Tagline: **Pulse. Partner. Prevail.**
 - Copyright and legal links
@@ -577,7 +577,7 @@ Content summary:
 - [ ] World map or region graphics (for section 5)
 
 ### Technical
-- [ ] Email address active: export@pavanity.com
+- [ ] Email address active: export@keshav.com
 - [ ] RFQ form created (if using modal) or contact page ready
 - [ ] All internal page links functional
 - [ ] Mobile responsiveness tested
@@ -589,7 +589,7 @@ Content summary:
 ### Changes Based on Client Feedback:
 
 1. **Reduced from original 7 sections to client's 7 sections:**
-   - Original had: Hero, Trust Block, Divisions, Why Pavanity, Global Reach, Testimonials, Final CTA
+   - Original had: Hero, Trust Block, Divisions, Why Keshav, Global Reach, Testimonials, Final CTA
    - **New:** Hero, Business Continuity, Divisions, Commercial Scope, Global Markets, Business Enquiries, Footer
 
 2. **Tone & Language:**
@@ -685,7 +685,7 @@ The design approach remains:
 - **International trade emphasis**
 
 **Client Tagline:** "Pulse. Partner. Prevail."
-**Contact:** export@pavanity.com
+**Contact:** export@keshav.com
 
 ---
 

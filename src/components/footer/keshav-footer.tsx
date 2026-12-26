@@ -1,12 +1,12 @@
 import { Link } from 'react-router-dom'
-import { footerQuickLinks, footerLegalLinks, footerContent } from '../../data/pavanity-data'
+import { footerQuickLinks, footerLegalLinks, footerContent } from '../../data/keshav-data'
 
 interface LinkData {
     name: string;
     path: string;
 }
 
-export default function PavanityFooter() {
+export default function KeshavFooter() {
   return (
     <div className="relative bg-title dark:bg-dark-secondary">
         <div className="s-pt-100">

@@ -1,5 +1,5 @@
-# TEMPLATE-TO-PAVANITY COMPONENT MAPPING
-## Using index-v4 Template Components for Pavanity Global
+# TEMPLATE-TO-KESHAV COMPONENT MAPPING
+## Using index-v4 Template Components for Keshav Global
 
 **Date:** December 14, 2025
 **Approach:** Use existing template components, change content only (minimal code changes)
@@ -41,7 +41,7 @@ Instead of creating custom components, we will:
 
 ---
 
-## 🗺️ PAVANITY SECTION MAPPING
+## 🗺️ KESHAV SECTION MAPPING
 
 ### **SECTION 1: HERO SECTION**
 
@@ -69,7 +69,7 @@ Instead of creating custom components, we will:
 ```
 
 **Changes Needed:**
-1. ✅ Replace background image with Pavanity hero image
+1. ✅ Replace background image with Keshav hero image
 2. ✅ Change H2 text to: "International Food & Ingredient Supplier"
 3. ✅ Add H3 below H2: "Export Supply for Global Food Businesses"
 4. ✅ Add description paragraph
@@ -136,7 +136,7 @@ Instead of creating custom components, we will:
    - **Card 2:** Commercial Clarity
    - **Card 3:** Trade Readiness
 
-**New Data in pavanity-data.ts:**
+**New Data in keshav-data.ts:**
 ```typescript
 export const businessContinuity = [
     {
@@ -228,14 +228,14 @@ export const businessContinuity = [
 
 **Use Existing Data:**
 ```typescript
-// Already exists in pavanity-data.ts
+// Already exists in keshav-data.ts
 export const divisions = [
-    { id: 1, name: "Pavanity SpiceLine™", tagline: "Spices, Masalas & Seasonings", ... },
-    { id: 2, name: "Pavanity NatureFoods™", tagline: "Superfoods, Seeds & Plant Ingredients", ... },
-    { id: 3, name: "Pavanity AgroFoods™", tagline: "Dehydrated Vegetables & Ingredients", ... },
-    { id: 4, name: "Pavanity NutSpread™", tagline: "Nut-Based Spreads", ... },
-    { id: 5, name: "Pavanity SweetCane™", tagline: "Natural Sweeteners", ... },
-    { id: 6, name: "Pavanity SnackFit™", tagline: "Roasted & Functional Snacks", ... }
+    { id: 1, name: "Keshav SpiceLine™", tagline: "Spices, Masalas & Seasonings", ... },
+    { id: 2, name: "Keshav NatureFoods™", tagline: "Superfoods, Seeds & Plant Ingredients", ... },
+    { id: 3, name: "Keshav AgroFoods™", tagline: "Dehydrated Vegetables & Ingredients", ... },
+    { id: 4, name: "Keshav NutSpread™", tagline: "Nut-Based Spreads", ... },
+    { id: 5, name: "Keshav SweetCane™", tagline: "Natural Sweeteners", ... },
+    { id: 6, name: "Keshav SnackFit™", tagline: "Roasted & Functional Snacks", ... }
 ];
 ```
 
@@ -287,7 +287,7 @@ export const divisions = [
    - **Card 3:** Markets
    - **Card 4:** Compliance
 
-**New Data in pavanity-data.ts:**
+**New Data in keshav-data.ts:**
 ```typescript
 export const commercialScope = [
     {
@@ -395,7 +395,7 @@ export const globalMarkets = [
 2. ✅ Center align the content
 3. ✅ Change heading to: "For export supply discussions and commercial enquiries."
 4. ✅ Remove email input and subscribe button
-5. ✅ Add email display: "export@pavanity.com"
+5. ✅ Add email display: "export@keshav.com"
 6. ✅ Add response time text: "Response within 24–48 working hours."
 7. ✅ Add "Request RFQ" button
 
@@ -408,8 +408,8 @@ export const globalMarkets = [
                 For export supply discussions and commercial enquiries.
             </h2>
             <div className="mt-6">
-                <a href="mailto:export@pavanity.com" className="text-xl md:text-2xl text-primary font-medium">
-                    export@pavanity.com
+                <a href="mailto:export@keshav.com" className="text-xl md:text-2xl text-primary font-medium">
+                    export@keshav.com
                 </a>
             </div>
             <p className="mt-4 text-lg">
@@ -443,17 +443,17 @@ export const globalMarkets = [
 - Copyright
 
 **Changes Needed:**
-1. ✅ Simplify to 3 columns only (or horizontal layout like your PavanityFooter)
+1. ✅ Simplify to 3 columns only (or horizontal layout like your KeshavFooter)
 2. ✅ Remove Social Media section
 3. ✅ Remove Shop section
 4. ✅ Remove detailed description
-5. ✅ Replace links with Pavanity links
-6. ✅ Add brand name heading: "PAVANITY GLOBAL"
+5. ✅ Replace links with Keshav links
+6. ✅ Add brand name heading: "KESHAV GLOBAL"
 7. ✅ Add tagline: "International Food & Ingredient Supplier"
 8. ✅ Add motto section: "Pulse. Partner. Prevail."
 9. ✅ Update copyright text
 
-**Recommendation:** Use your already-created PavanityFooter.tsx (it's simpler and matches requirements better)
+**Recommendation:** Use your already-created KeshavFooter.tsx (it's simpler and matches requirements better)
 
 **OR Simplify FooterFour:**
 ```tsx
@@ -462,7 +462,7 @@ export const globalMarkets = [
         <div className="max-w-1366 mx-auto">
             {/* Brand Section */}
             <div className="text-center pb-12 border-b">
-                <h3 className="text-3xl font-bold">PAVANITY GLOBAL</h3>
+                <h3 className="text-3xl font-bold">KESHAV GLOBAL</h3>
                 <p className="text-lg mt-2">International Food & Ingredient Supplier</p>
             </div>
 
@@ -482,7 +482,7 @@ export const globalMarkets = [
 
             {/* Copyright & Legal */}
             <div className="py-6 flex items-center justify-between">
-                <p>© 2025 Pavanity Global. All rights reserved.</p>
+                <p>© 2025 Keshav Global. All rights reserved.</p>
                 <div className="flex gap-6">
                     {footerLegalLinks.map((link) => (
                         <Link to={link.path}>{link.name}</Link>
@@ -494,7 +494,7 @@ export const globalMarkets = [
 </div>
 ```
 
-**Estimated Changes:** 15 minutes (OR use existing PavanityFooter.tsx)
+**Estimated Changes:** 15 minutes (OR use existing KeshavFooter.tsx)
 
 ---
 
@@ -531,12 +531,12 @@ export const globalMarkets = [
     <li className="relative">
         <Link to="#">Product Divisions<span></span></Link>
         <ul className="sub-menu ...">
-            <li><Link to="/product-divisions/spiceline">Pavanity SpiceLine™</Link></li>
-            <li><Link to="/product-divisions/naturefoods">Pavanity NatureFoods™</Link></li>
-            <li><Link to="/product-divisions/agrofoods">Pavanity AgroFoods™</Link></li>
-            <li><Link to="/product-divisions/nutspread">Pavanity NutSpread™</Link></li>
-            <li><Link to="/product-divisions/sweetcane">Pavanity SweetCane™</Link></li>
-            <li><Link to="/product-divisions/snackfit">Pavanity SnackFit™</Link></li>
+            <li><Link to="/product-divisions/spiceline">Keshav SpiceLine™</Link></li>
+            <li><Link to="/product-divisions/naturefoods">Keshav NatureFoods™</Link></li>
+            <li><Link to="/product-divisions/agrofoods">Keshav AgroFoods™</Link></li>
+            <li><Link to="/product-divisions/nutspread">Keshav NutSpread™</Link></li>
+            <li><Link to="/product-divisions/sweetcane">Keshav SweetCane™</Link></li>
+            <li><Link to="/product-divisions/snackfit">Keshav SnackFit™</Link></li>
         </ul>
     </li>
 
@@ -567,15 +567,15 @@ export const globalMarkets = [
 
 ## 📦 FILES TO MODIFY
 
-### 1. Create New Home Page: `pavanity-home-v4.tsx`
+### 1. Create New Home Page: `keshav-home-v4.tsx`
 
-**File:** `/src/pages/index/pavanity-home-v4.tsx`
+**File:** `/src/pages/index/keshav-home-v4.tsx`
 
 **Action:** Copy `index-four.tsx` and modify sections as outlined above
 
 **Steps:**
-1. Copy index-four.tsx → pavanity-home-v4.tsx
-2. Import pavanity-data.ts instead of template data
+1. Copy index-four.tsx → keshav-home-v4.tsx
+2. Import keshav-data.ts instead of template data
 3. Modify each section according to mapping above
 4. Remove BestSeller, Trending, BlogFour sections
 5. Modify NewsTwo section for Business Enquiries
@@ -583,27 +583,27 @@ export const globalMarkets = [
 
 ---
 
-### 2. Create New Navbar: `navbar-pavanity.tsx`
+### 2. Create New Navbar: `navbar-keshav.tsx`
 
-**File:** `/src/components/navbar/navbar-pavanity.tsx`
+**File:** `/src/components/navbar/navbar-keshav.tsx`
 
 **Action:** Copy `navbar-four.tsx` and modify menu
 
 **Steps:**
-1. Copy navbar-four.tsx → navbar-pavanity.tsx
+1. Copy navbar-four.tsx → navbar-keshav.tsx
 2. Replace menu structure as outlined above
 3. Add RFQ button
 4. Remove login/cart/search/wishlist
 
-**Alternative:** Modify existing PavanityNavbar to match NavbarFour styling
+**Alternative:** Modify existing KeshavNavbar to match NavbarFour styling
 
 ---
 
 ### 3. Footer: Use Existing or Modify
 
-**Option A (Recommended):** Use existing `pavanity-footer.tsx` (already matches requirements)
+**Option A (Recommended):** Use existing `keshav-footer.tsx` (already matches requirements)
 
-**Option B:** Create `footer-pavanity.tsx` by copying and simplifying footer-four.tsx
+**Option B:** Create `footer-keshav.tsx` by copying and simplifying footer-four.tsx
 
 ---
 
@@ -615,18 +615,18 @@ export const globalMarkets = [
 ```tsx
 // OLD
 <Route path="/" element={<TestHome/>} />
-<Route path="/full" element={<PavanityHome/>} />
+<Route path="/full" element={<KeshavHome/>} />
 
 // NEW
-<Route path="/" element={<PavanityHomeV4/>} />
+<Route path="/" element={<KeshavHomeV4/>} />
 <Route path="/old-template" element={<IndexFour/>} />
 ```
 
 ---
 
-### 5. Update pavanity-data.ts
+### 5. Update keshav-data.ts
 
-**File:** `/src/data/pavanity-data.ts`
+**File:** `/src/data/keshav-data.ts`
 
 **Action:** Already exists! Just ensure all data is complete.
 
@@ -647,7 +647,7 @@ export const globalMarkets = [
 
 | Task | Time |
 |------|------|
-| Create pavanity-home-v4.tsx | 1.5 hours |
+| Create keshav-home-v4.tsx | 1.5 hours |
 | Modify navbar-four.tsx | 30 minutes |
 | Footer (use existing) | 0 minutes |
 | Update routing | 10 minutes |
@@ -670,7 +670,7 @@ export const globalMarkets = [
 **Update in tailwind.config.js:**
 ```javascript
 colors: {
-    primary: '#1E5B8C', // Pavanity accent blue (was template primary)
+    primary: '#1E5B8C', // Keshav accent blue (was template primary)
     // ... other colors
 }
 ```
@@ -694,9 +694,9 @@ colors: {
 ## 📋 CHECKLIST
 
 ### Phase 1: Setup (30 min)
-- [ ] Copy index-four.tsx → pavanity-home-v4.tsx
-- [ ] Copy navbar-four.tsx → navbar-pavanity.tsx
-- [ ] Verify pavanity-data.ts is complete
+- [ ] Copy index-four.tsx → keshav-home-v4.tsx
+- [ ] Copy navbar-four.tsx → navbar-keshav.tsx
+- [ ] Verify keshav-data.ts is complete
 - [ ] Update App.tsx routing
 
 ### Phase 2: Hero Section (10 min)
@@ -750,7 +750,7 @@ colors: {
 - [ ] Test mobile menu
 
 ### Phase 9: Footer (0-15 min)
-- [ ] Use existing PavanityFooter OR
+- [ ] Use existing KeshavFooter OR
 - [ ] Simplify FooterFour
 
 ### Phase 10: Testing & Polish (1 hour)
@@ -774,29 +774,29 @@ colors: {
 
 ### Step 1: Copy Base File
 ```bash
-cp src/pages/index/index-four.tsx src/pages/index/pavanity-home-v4.tsx
+cp src/pages/index/index-four.tsx src/pages/index/keshav-home-v4.tsx
 ```
 
 ### Step 2: Copy Navbar
 ```bash
-cp src/components/navbar/navbar-four.tsx src/components/navbar/navbar-pavanity.tsx
+cp src/components/navbar/navbar-four.tsx src/components/navbar/navbar-keshav.tsx
 ```
 
-### Step 3: Update Imports in pavanity-home-v4.tsx
+### Step 3: Update Imports in keshav-home-v4.tsx
 ```tsx
 // OLD
 import NavbarFour from '../../components/navbar/navbar-four'
 
 // NEW
-import NavbarPavanity from '../../components/navbar/navbar-pavanity'
+import NavbarKeshav from '../../components/navbar/navbar-keshav'
 ```
 
 ### Step 4: Update App.tsx
 ```tsx
-import PavanityHomeV4 from './pages/index/pavanity-home-v4'
+import KeshavHomeV4 from './pages/index/keshav-home-v4'
 
 // In Routes:
-<Route path="/" element={<PavanityHomeV4/>} />
+<Route path="/" element={<KeshavHomeV4/>} />
 ```
 
 ### Step 5: Start Modifying Sections
@@ -808,8 +808,8 @@ Follow the section-by-section mapping above.
 
 After completion, verify:
 - [ ] Home page loads with all 7 sections
-- [ ] Navbar shows Pavanity menu (no e-commerce)
-- [ ] Footer shows Pavanity content
+- [ ] Navbar shows Keshav menu (no e-commerce)
+- [ ] Footer shows Keshav content
 - [ ] No "Add to Cart" or e-commerce elements
 - [ ] All links work (even if pages not created yet)
 - [ ] Mobile responsive works
@@ -825,14 +825,14 @@ After completion, verify:
 1. ✅ Approve using index-v4 template approach?
 2. ✅ Approve section mapping (Hero → Business Continuity → Divisions → etc.)?
 3. ✅ Approve navbar changes?
-4. ✅ Approve footer (use existing PavanityFooter)?
+4. ✅ Approve footer (use existing KeshavFooter)?
 5. ✅ Any specific styling preferences?
 6. ✅ Keep or remove dark mode?
 7. ✅ Ready to start Phase 1?
 
 Once approved, I can start creating:
-1. `pavanity-home-v4.tsx` (modified index-four)
-2. `navbar-pavanity.tsx` (modified navbar-four)
+1. `keshav-home-v4.tsx` (modified index-four)
+2. `navbar-keshav.tsx` (modified navbar-four)
 3. Update routing
 4. Begin section-by-section content replacement
 

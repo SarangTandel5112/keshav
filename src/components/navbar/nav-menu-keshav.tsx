@@ -3,7 +3,7 @@ interface NavMenuProps {
     setToggle: React.Dispatch<React.SetStateAction<boolean>>;
 }
 
-export default function NavMenuPavanity({toggle, setToggle}: NavMenuProps) {
+export default function NavMenuKeshav({toggle, setToggle}: NavMenuProps) {
   return (
     <div className="flex items-center gap-4 sm:gap-6">
         {/* Hamburger Menu Toggle */}

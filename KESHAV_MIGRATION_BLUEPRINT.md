@@ -1,5 +1,5 @@
-# PAVANITY GLOBAL - MIGRATION BLUEPRINT
-## Template to Pavanity Conversion Plan
+# KESHAV GLOBAL - MIGRATION BLUEPRINT
+## Template to Keshav Conversion Plan
 
 **Date:** December 14, 2025
 **Status:** Ready for Discussion & Approval
@@ -10,18 +10,18 @@
 
 ### Current Status
 ✅ **COMPLETED:**
-- PavanityNavbar created (login/cart/wishlist/search removed)
-- PavanityFooter created (matches requirements)
+- KeshavNavbar created (login/cart/wishlist/search removed)
+- KeshavFooter created (matches requirements)
 - All 6 home page sections created
-- pavanity-data.ts with complete content
-- pavanity-home.tsx integrating all sections
+- keshav-data.ts with complete content
+- keshav-home.tsx integrating all sections
 
 🔄 **PENDING:**
 - Clean up and finalize navbar/footer
 - Create inner pages (About, Quality, Private Label, Global Markets, Contact)
 - Remove/disable e-commerce features
 - Update routing structure
-- Add custom Pavanity styling/theme
+- Add custom Keshav styling/theme
 - Replace placeholder images
 
 ---
@@ -29,7 +29,7 @@
 ## 🎯 MIGRATION STRATEGY
 
 ### Option A: Clean Slate Approach (RECOMMENDED)
-**Description:** Keep Pavanity components, remove all e-commerce/blog features
+**Description:** Keep Keshav components, remove all e-commerce/blog features
 
 **Pros:**
 - Clean, focused codebase
@@ -60,23 +60,23 @@
 
 ### ✅ COMPONENTS TO KEEP & USE
 
-#### 1. **Layout Components (Pavanity)**
+#### 1. **Layout Components (Keshav)**
 | Component | Status | Notes |
 |-----------|--------|-------|
-| `PavanityNavbar` | ✅ Created | Already has Product Divisions dropdown, no e-commerce |
-| `PavanityFooter` | ✅ Created | Matches requirements exactly |
+| `KeshavNavbar` | ✅ Created | Already has Product Divisions dropdown, no e-commerce |
+| `KeshavFooter` | ✅ Created | Matches requirements exactly |
 | `ScrollToTop` | ✅ Keep | Useful utility component |
 | `Switcher` | ⚠️ Review | Dark mode switcher - decide if needed |
 
 **Recommendation:**
-- Use `PavanityNavbar` as main header
-- Use `PavanityFooter` as main footer
+- Use `KeshavNavbar` as main header
+- Use `KeshavFooter` as main footer
 - Keep `ScrollToTop` for better UX
 - **DECISION NEEDED:** Keep dark mode switcher or remove?
 
 ---
 
-#### 2. **Home Page Sections (Pavanity)**
+#### 2. **Home Page Sections (Keshav)**
 | Section | Component | Status | Matches Requirements |
 |---------|-----------|--------|---------------------|
 | Section 1 | `HeroSection.tsx` | ✅ Created | ✅ Yes |
@@ -85,7 +85,7 @@
 | Section 4 | `CommercialScopeSection.tsx` | ✅ Created | ✅ Yes |
 | Section 5 | `GlobalMarketsSection.tsx` | ✅ Created | ✅ Yes |
 | Section 6 | `BusinessEnquiriesSection.tsx` | ✅ Created | ✅ Yes |
-| Section 7 | `PavanityFooter` | ✅ Created | ✅ Yes |
+| Section 7 | `KeshavFooter` | ✅ Created | ✅ Yes |
 
 **Recommendation:**
 - All sections are created and ready
@@ -150,8 +150,8 @@
 src/
 ├── components/
 │   ├── layout/
-│   │   ├── PavanityNavbar.tsx          ✅ Keep
-│   │   ├── PavanityFooter.tsx          ✅ Keep
+│   │   ├── KeshavNavbar.tsx          ✅ Keep
+│   │   ├── KeshavFooter.tsx          ✅ Keep
 │   │   ├── ScrollToTop.tsx             ✅ Keep
 │   │   └── Switcher.tsx                ⚠️ Review
 │   │
@@ -169,12 +169,12 @@ src/
 │   │   └── Button.tsx                  (Reusable button component)
 │   │
 │   └── [REMOVE OLD COMPONENTS]
-│       ❌ navbar/ (except PavanityNavbar)
-│       ❌ footer/ (except PavanityFooter)
+│       ❌ navbar/ (except KeshavNavbar)
+│       ❌ footer/ (except KeshavFooter)
 │       ❌ blog/, product/, account/, etc.
 │
 ├── pages/
-│   ├── Home.tsx                        ✅ (pavanity-home.tsx)
+│   ├── Home.tsx                        ✅ (keshav-home.tsx)
 │   ├── About.tsx                       🆕 Create (adapt template)
 │   ├── QualityCompliance.tsx           🆕 Create
 │   ├── PrivateLabel.tsx                🆕 Create
@@ -199,21 +199,21 @@ src/
 │       ❌ portfolio/, special/ (except Error.tsx)
 │
 ├── data/
-│   ├── pavanity-data.ts                ✅ Keep & expand
+│   ├── keshav-data.ts                ✅ Keep & expand
 │   └── [REMOVE] data.ts, blog.ts, index-*.ts, portfolio-data.ts
 │
 ├── assets/
 │   ├── img/
-│   │   ├── pavanity/                   🆕 Create
+│   │   ├── keshav/                   🆕 Create
 │   │   │   ├── hero/                   (Hero section images)
 │   │   │   ├── divisions/              (6 division images)
 │   │   │   ├── about/                  (About page images)
 │   │   │   ├── facilities/             (Quality/compliance images)
-│   │   │   └── logo/                   (Pavanity logos)
+│   │   │   └── logo/                   (Keshav logos)
 │   │   └── [KEEP] svg/, icon/
 │   │
 │   ├── css/
-│   │   ├── pavanity-theme.css          🆕 Create (custom Pavanity styles)
+│   │   ├── keshav-theme.css          🆕 Create (custom Keshav styles)
 │   │   └── style.css                   ✅ Keep (base template styles)
 │   │
 │   └── fonts/                          ✅ Keep (Josefin Sans or update)
@@ -239,7 +239,7 @@ src/
 [Logo] [Home] [Pages] [Shop] [Blog] [Contact] [Login] [Cart] [Search]
 ```
 
-### Pavanity Navbar (pavanity-navbar.tsx) ✅
+### Keshav Navbar (keshav-navbar.tsx) ✅
 **Features:**
 - ✅ Logo with tagline
 - ✅ Product Divisions dropdown (6 divisions)
@@ -255,7 +255,7 @@ src/
 ```
 
 **RECOMMENDATION:**
-- ✅ Use `PavanityNavbar` - Already matches requirements
+- ✅ Use `KeshavNavbar` - Already matches requirements
 - ✅ Already cleaned from e-commerce features
 - ⚠️ May need minor styling adjustments
 
@@ -277,7 +277,7 @@ src/
 - ❌ E-commerce focused links
 - ❌ Too complex for B2B site
 
-### Pavanity Footer (pavanity-footer.tsx) ✅
+### Keshav Footer (keshav-footer.tsx) ✅
 **Features:**
 - ✅ Brand name & tagline
 - ✅ Quick links (horizontal)
@@ -288,19 +288,19 @@ src/
 
 **Structure:**
 ```
-PAVANITY GLOBAL
+KESHAV GLOBAL
 International Food & Ingredient Supplier
 
 [Quick Links: Product Divisions | Quality | Private Label | Global Markets | About | Contact]
 
 Pulse. Partner. Prevail.
 
-© 2025 Pavanity Global. All rights reserved.
+© 2025 Keshav Global. All rights reserved.
 Privacy Policy | Terms & Conditions | Export Compliance
 ```
 
 **RECOMMENDATION:**
-- ✅ Use `PavanityFooter` - Perfect match
+- ✅ Use `KeshavFooter` - Perfect match
 - ✅ Already matches requirements exactly
 - ⚠️ May need minor styling adjustments
 
@@ -318,8 +318,8 @@ The template has many pre-built sections across 6 home page variants:
 - Newsletter sections
 - Partner sections
 
-**Usability for Pavanity:**
-| Template Section | Pavanity Use | Adaptation Needed |
+**Usability for Keshav:**
+| Template Section | Keshav Use | Adaptation Needed |
 |-----------------|--------------|-------------------|
 | Banner sliders | ❌ Not needed | Hero section already created |
 | Product grids | ⚠️ Maybe | Product divisions already created |
@@ -349,7 +349,7 @@ The template has many pre-built sections across 6 home page variants:
 - ✅ Grid/flex utilities
 
 **What to Update:**
-- 🔄 Color palette (to Pavanity colors)
+- 🔄 Color palette (to Keshav colors)
 - 🔄 Primary button styles
 - 🔄 Card/border styles
 - 🔄 Heading styles
@@ -357,23 +357,23 @@ The template has many pre-built sections across 6 home page variants:
 
 ### Recommended Approach:
 
-**1. Create `pavanity-theme.css` for custom overrides:**
+**1. Create `keshav-theme.css` for custom overrides:**
 ```css
-/* Pavanity Global Color Palette */
+/* Keshav Global Color Palette */
 :root {
-  --pavanity-dark: #2C2C2C;
-  --pavanity-gray: #666666;
-  --pavanity-light-gray: #F5F5F5;
-  --pavanity-border-gray: #E0E0E0;
-  --pavanity-accent-blue: #1E5B8C;
-  --pavanity-success-green: #2D6A4F;
-  --pavanity-white: #FFFFFF;
+  --keshav-dark: #2C2C2C;
+  --keshav-gray: #666666;
+  --keshav-light-gray: #F5F5F5;
+  --keshav-border-gray: #E0E0E0;
+  --keshav-accent-blue: #1E5B8C;
+  --keshav-success-green: #2D6A4F;
+  --keshav-white: #FFFFFF;
 }
 
 /* Override template primary color */
 .rfq-button,
 .btn-primary {
-  background-color: var(--pavanity-accent-blue);
+  background-color: var(--keshav-accent-blue);
 }
 /* ... more overrides */
 ```
@@ -384,12 +384,12 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        'pavanity-dark': '#2C2C2C',
-        'pavanity-gray': '#666666',
-        'pavanity-light': '#F5F5F5',
-        'pavanity-border': '#E0E0E0',
-        'pavanity-blue': '#1E5B8C',
-        'pavanity-green': '#2D6A4F',
+        'keshav-dark': '#2C2C2C',
+        'keshav-gray': '#666666',
+        'keshav-light': '#F5F5F5',
+        'keshav-border': '#E0E0E0',
+        'keshav-blue': '#1E5B8C',
+        'keshav-green': '#2D6A4F',
       }
     }
   }
@@ -402,27 +402,27 @@ module.exports = {
 
 ### PHASE 1: Clean Up & Foundation (2-3 hours)
 **Tasks:**
-1. ✅ Review existing Pavanity components (navbar, footer, sections)
+1. ✅ Review existing Keshav components (navbar, footer, sections)
 2. 🔄 Update App.tsx routing - Remove e-commerce/blog routes
 3. 🔄 Delete unused components, pages, data files
-4. 🔄 Update pavanity-data.ts with any missing content
-5. 🔄 Create pavanity-theme.css with color variables
-6. 🔄 Update tailwind.config.js with Pavanity colors
+4. 🔄 Update keshav-data.ts with any missing content
+5. 🔄 Create keshav-theme.css with color variables
+6. 🔄 Update tailwind.config.js with Keshav colors
 
 **Deliverables:**
 - Clean routing structure
-- Pavanity-only components
+- Keshav-only components
 - Custom theme styles ready
 
 ---
 
 ### PHASE 2: Finalize Header & Footer (1-2 hours)
 **Tasks:**
-1. 🔄 Review PavanityNavbar styling
+1. 🔄 Review KeshavNavbar styling
 2. 🔄 Ensure sticky header works perfectly
 3. 🔄 Test Product Divisions dropdown
 4. 🔄 Test mobile menu
-5. 🔄 Review PavanityFooter styling
+5. 🔄 Review KeshavFooter styling
 6. 🔄 Ensure all footer links are correct
 7. ✅ Remove dark mode switcher (or keep if wanted)
 
@@ -454,7 +454,7 @@ module.exports = {
 
 **4.1 About Page (1 hour)**
 - Adapt template About page structure
-- Replace with Pavanity content
+- Replace with Keshav content
 - Add company story, mission, vision
 
 **4.2 Quality & Compliance Page (1 hour)**
@@ -477,7 +477,7 @@ module.exports = {
 **4.5 Contact Page (1 hour)**
 - Adapt existing contact page
 - RFQ form
-- Email: export@pavanity.com
+- Email: export@keshav.com
 - Business hours
 - Response time commitment
 
@@ -535,7 +535,7 @@ module.exports = {
 5. Deploy to production
 
 **Deliverables:**
-- Live Pavanity Global website
+- Live Keshav Global website
 
 ---
 
@@ -568,12 +568,12 @@ Please provide answers to the following questions:
 - [ ] No, remove dark mode (light theme only)
 - [ ] Undecided
 
-**Current Status:** Template has dark mode, Pavanity components support it
+**Current Status:** Template has dark mode, Keshav components support it
 
 ---
 
 ### 2. Logo
-**Question:** Do you have a Pavanity Global logo ready?
+**Question:** Do you have a Keshav Global logo ready?
 
 **Options:**
 - [ ] Yes, I have a logo (please provide: SVG + PNG)
@@ -604,7 +604,7 @@ Please provide answers to the following questions:
 
 | Field | Value |
 |-------|-------|
-| Company Email | export@pavanity.com ✅ |
+| Company Email | export@keshav.com ✅ |
 | Phone Number | _________________ |
 | Office Address | _________________ |
 | Business Hours | _________________ |
@@ -729,7 +729,7 @@ After migration, the website should have:
 
 **Questions for Client:**
 1. What is your preferred deployment platform? (Vercel, Netlify, AWS, etc.)
-2. Do you have domain name ready? (www.pavanityglobal.com?)
+2. Do you have domain name ready? (www.keshavglobal.com?)
 3. Do you need CMS integration for content updates?
 4. Do you need multi-language support?
 
@@ -766,4 +766,4 @@ If you have any questions or concerns about this blueprint, please let me know a
 
 **END OF BLUEPRINT**
 
-*This document will serve as our roadmap for the Pavanity Global website migration. All decisions and progress will be tracked against this blueprint.*
+*This document will serve as our roadmap for the Keshav Global website migration. All decisions and progress will be tracked against this blueprint.*
