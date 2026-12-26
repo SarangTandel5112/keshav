@@ -1,6 +1,6 @@
 /**
  * SEO config for per-page meta tags. Used by SeoHead component.
- * SITE_URL is injected at runtime from window.location.origin for canonical/og:url.
+ * Canonical/og:url use SITE_URL from scripts/site-url.js.
  */
 export const SITE_NAME = 'Keshav Chemical';
 
@@ -12,9 +12,9 @@ export interface SeoConfig {
 
 export const seoConfig: Record<string, SeoConfig> = {
   '/': {
-    title: 'Construction Chemicals & Tile Fixing Solutions',
+    title: 'Keshav Chemical | Tile Adhesive & Grout Manufacturer, Gujarat',
     description:
-      'Keshav Chemical supplies tile adhesives, epoxy grout, polymer grout, block fixing mortar, tile cleaner, SBR latex and construction chemical solutions for professional building projects.',
+      'Gujarat manufacturer of tile adhesives (KC-1 to KC-6), epoxy & polymer grouts, Block Fix mortar, SBR latex and tile cleaner. Bulk & private-label supply in India.',
     keywords:
       'Keshav Chemical, tile adhesive, tile grout, epoxy grout, polymer grout, block fixing mortar, tile cleaner, SBR latex, construction chemicals',
   },
